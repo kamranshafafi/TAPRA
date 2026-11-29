@@ -1,0 +1,151 @@
+env,area,nodes,traffic,seed,method,energy_kj,distance_m,mean_power_w,planned_mbit_per_kj
+urban,500,20,homogeneous,1,Fixed rooftop AP,42.122,0.0,168.49,156.37
+urban,500,20,homogeneous,1,Traffic centroid,41.781,171.1,167.12,303.37
+urban,500,20,homogeneous,2,Traffic centroid,41.619,252.4,166.47,257.18
+urban,500,20,homogeneous,2,Fixed rooftop AP,42.122,0.0,168.49,34.21
+urban,500,20,homogeneous,3,Traffic centroid,41.77,176.5,167.08,146.02
+urban,500,20,homogeneous,3,Fixed rooftop AP,42.122,0.0,168.49,30.09
+urban,500,20,homogeneous,1,Full search every slot,41.522,2261.3,166.09,498.23
+urban,500,20,homogeneous,4,Traffic centroid,41.798,162.6,167.19,257.89
+urban,500,20,homogeneous,4,Fixed rooftop AP,42.122,0.0,168.49,92.07
+urban,500,20,homogeneous,2,Full search every slot,41.415,2051.5,165.66,457.88
+urban,500,20,homogeneous,3,Full search every slot,40.537,2201.7,162.15,423.28
+urban,500,20,homogeneous,5,Traffic centroid,41.814,154.7,167.25,213.75
+urban,500,20,homogeneous,5,Fixed rooftop AP,42.122,0.0,168.49,23.92
+urban,500,20,homogeneous,6,Traffic centroid,41.664,229.5,166.66,189.55
+urban,500,20,homogeneous,6,Fixed rooftop AP,42.122,0.0,168.49,99.79
+urban,500,20,homogeneous,4,Full search every slot,40.521,1954.2,162.09,495.05
+urban,500,20,homogeneous,7,Traffic centroid,41.74,191.5,166.96,234.63
+urban,500,20,homogeneous,7,Fixed rooftop AP,42.122,0.0,168.49,41.92
+urban,500,20,homogeneous,5,Full search every slot,40.963,2121.0,163.85,448.74
+urban,500,20,homogeneous,8,Traffic centroid,41.884,119.5,167.54,205.63
+urban,500,20,homogeneous,8,Fixed rooftop AP,42.122,0.0,168.49,90.27
+urban,500,20,homogeneous,6,Full search every slot,40.382,2250.8,161.53,403.74
+urban,500,20,homogeneous,9,Traffic centroid,41.75,186.8,167.0,223.16
+urban,500,20,homogeneous,9,Fixed rooftop AP,42.122,0.0,168.49,111.1
+urban,500,20,homogeneous,7,Full search every slot,40.422,2105.5,161.69,480.21
+urban,500,20,homogeneous,8,Full search every slot,40.505,2076.8,162.02,452.76
+urban,500,20,homogeneous,10,Traffic centroid,41.833,145.0,167.33,189.56
+urban,500,20,homogeneous,10,Fixed rooftop AP,42.122,0.0,168.49,33.95
+urban,500,20,heterogeneous,1,Traffic centroid,41.824,149.4,167.3,706.41
+urban,500,20,heterogeneous,1,Fixed rooftop AP,42.122,0.0,168.49,232.75
+urban,500,20,homogeneous,9,Full search every slot,40.409,2217.3,161.64,462.54
+urban,500,20,heterogeneous,2,Traffic centroid,41.827,147.9,167.31,592.56
+urban,500,20,heterogeneous,2,Fixed rooftop AP,42.122,0.0,168.49,132.45
+urban,500,20,homogeneous,10,Full search every slot,40.844,2107.3,163.38,496.96
+urban,500,20,heterogeneous,3,Traffic centroid,41.863,129.9,167.45,530.34
+urban,500,20,heterogeneous,3,Fixed rooftop AP,42.122,0.0,168.49,251.27
+urban,500,20,heterogeneous,1,Full search every slot,43.979,1858.9,175.91,1005.94
+urban,500,20,heterogeneous,4,Traffic centroid,41.736,193.6,166.94,737.95
+urban,500,20,heterogeneous,4,Fixed rooftop AP,42.122,0.0,168.49,264.13
+urban,500,20,heterogeneous,2,Full search every slot,43.859,1930.9,175.44,895.88
+urban,500,20,heterogeneous,5,Traffic centroid,41.917,103.1,167.67,703.49
+urban,500,20,heterogeneous,5,Fixed rooftop AP,42.122,0.0,168.49,76.64
+urban,500,20,heterogeneous,3,Full search every slot,44.749,1863.0,179.0,879.55
+urban,500,20,heterogeneous,6,Traffic centroid,41.643,240.4,166.57,512.35
+urban,500,20,heterogeneous,6,Fixed rooftop AP,42.122,0.0,168.49,105.19
+urban,500,20,heterogeneous,4,Full search every slot,43.944,2293.4,175.77,890.28
+urban,500,20,heterogeneous,7,Traffic centroid,41.871,125.9,167.49,531.5
+urban,500,20,heterogeneous,7,Fixed rooftop AP,42.122,0.0,168.49,166.14
+urban,500,20,heterogeneous,5,Full search every slot,44.146,1495.3,176.58,933.82
+urban,500,20,heterogeneous,8,Traffic centroid,41.896,113.2,167.59,596.51
+urban,500,20,heterogeneous,8,Fixed rooftop AP,42.122,0.0,168.49,292.94
+urban,500,20,heterogeneous,6,Full search every slot,44.725,1880.4,178.9,811.3
+urban,500,20,heterogeneous,9,Traffic centroid,41.785,169.1,167.14,677.53
+urban,500,20,heterogeneous,9,Fixed rooftop AP,42.122,0.0,168.49,346.17
+urban,500,20,heterogeneous,7,Full search every slot,45.021,1982.8,180.08,898.36
+urban,500,20,heterogeneous,10,Traffic centroid,41.807,158.2,167.23,653.89
+urban,500,20,heterogeneous,10,Fixed rooftop AP,42.122,0.0,168.49,153.54
+urban,500,20,heterogeneous,8,Full search every slot,44.754,1888.5,179.02,853.45
+suburban,500,20,homogeneous,1,Traffic centroid,41.881,121.1,167.52,497.16
+suburban,500,20,homogeneous,1,Fixed rooftop AP,42.122,0.0,168.49,308.11
+urban,500,20,heterogeneous,9,Full search every slot,45.666,1910.3,182.67,886.89
+suburban,500,20,homogeneous,2,Traffic centroid,41.836,143.7,167.34,518.48
+suburban,500,20,homogeneous,2,Fixed rooftop AP,42.122,0.0,168.49,407.55
+urban,500,20,heterogeneous,10,Full search every slot,43.846,2058.8,175.38,877.97
+suburban,500,20,homogeneous,3,Traffic centroid,41.749,187.3,166.99,541.58
+suburban,500,20,homogeneous,3,Fixed rooftop AP,42.122,0.0,168.49,344.12
+suburban,500,20,homogeneous,1,Full search every slot,41.614,2248.1,166.46,663.35
+suburban,500,20,homogeneous,4,Traffic centroid,41.835,144.0,167.34,509.86
+suburban,500,20,homogeneous,4,Fixed rooftop AP,42.122,0.0,168.49,306.82
+suburban,500,20,homogeneous,2,Full search every slot,42.977,2346.1,171.91,637.16
+suburban,500,20,homogeneous,5,Traffic centroid,41.746,188.7,166.98,560.43
+suburban,500,20,homogeneous,5,Fixed rooftop AP,42.122,0.0,168.49,383.72
+suburban,500,20,homogeneous,3,Full search every slot,43.01,2260.7,172.04,646.53
+suburban,500,20,homogeneous,6,Traffic centroid,41.856,133.5,167.42,579.35
+suburban,500,20,homogeneous,6,Fixed rooftop AP,42.122,0.0,168.49,392.21
+suburban,500,20,homogeneous,4,Full search every slot,43.27,2278.9,173.08,631.47
+suburban,500,20,homogeneous,7,Traffic centroid,41.871,125.8,167.49,487.57
+suburban,500,20,homogeneous,7,Fixed rooftop AP,42.122,0.0,168.49,338.97
+suburban,500,20,homogeneous,5,Full search every slot,43.24,2499.3,172.96,653.76
+suburban,500,20,homogeneous,6,Full search every slot,43.101,2453.6,172.41,657.6
+suburban,500,20,homogeneous,8,Traffic centroid,41.853,135.2,167.41,544.33
+suburban,500,20,homogeneous,8,Fixed rooftop AP,42.122,0.0,168.49,381.15
+suburban,500,20,homogeneous,9,Traffic centroid,41.754,184.8,167.01,562.74
+suburban,500,20,homogeneous,9,Fixed rooftop AP,42.122,0.0,168.49,397.85
+suburban,500,20,homogeneous,7,Full search every slot,42.515,2341.5,170.06,627.96
+suburban,500,20,homogeneous,10,Traffic centroid,41.84,141.7,167.36,549.78
+suburban,500,20,homogeneous,10,Fixed rooftop AP,42.122,0.0,168.49,362.89
+suburban,500,20,homogeneous,8,Full search every slot,42.441,2485.4,169.76,666.02
+suburban,500,20,homogeneous,9,Full search every slot,42.622,2365.1,170.49,662.95
+suburban,500,20,homogeneous,10,Full search every slot,42.462,2428.4,169.85,652.87
+urban,500,20,homogeneous,1,VTOPA rule,42.108,2487.4,168.43,445.68
+urban,500,20,homogeneous,2,VTOPA rule,42.206,2427.4,168.82,386.99
+urban,500,20,homogeneous,3,VTOPA rule,40.837,2261.5,163.35,359.61
+urban,500,20,homogeneous,4,VTOPA rule,43.396,2166.4,173.58,410.34
+urban,500,20,homogeneous,5,VTOPA rule,41.031,2186.1,164.13,405.19
+urban,500,20,homogeneous,6,VTOPA rule,39.769,2661.4,159.07,349.15
+urban,500,20,homogeneous,7,VTOPA rule,42.495,2036.5,169.98,404.47
+urban,500,20,homogeneous,8,VTOPA rule,41.196,2295.0,164.78,401.82
+urban,500,20,homogeneous,9,VTOPA rule,41.274,2340.3,165.1,379.54
+urban,500,20,homogeneous,10,VTOPA rule,42.163,1907.7,168.65,422.53
+urban,500,20,heterogeneous,1,VTOPA rule,42.03,2396.6,168.12,901.38
+urban,500,20,heterogeneous,2,VTOPA rule,41.235,2268.0,164.94,846.53
+urban,500,20,heterogeneous,3,VTOPA rule,40.823,2222.0,163.29,853.95
+urban,500,20,heterogeneous,4,VTOPA rule,41.596,2441.2,166.38,855.19
+urban,500,20,heterogeneous,5,VTOPA rule,40.356,2276.4,161.42,929.54
+urban,500,20,heterogeneous,6,VTOPA rule,41.294,2161.1,165.18,803.92
+urban,500,20,heterogeneous,7,VTOPA rule,41.86,1852.1,167.44,853.93
+urban,500,20,heterogeneous,8,VTOPA rule,41.024,2086.7,164.1,829.14
+urban,500,20,heterogeneous,9,VTOPA rule,42.243,2428.5,168.97,844.69
+urban,500,20,heterogeneous,10,VTOPA rule,41.102,2084.7,164.41,853.61
+suburban,500,20,homogeneous,1,VTOPA rule,42.109,2344.3,168.44,595.9
+suburban,500,20,homogeneous,2,VTOPA rule,42.221,2309.3,168.88,577.08
+suburban,500,20,homogeneous,3,VTOPA rule,44.054,2679.1,176.22,585.52
+suburban,500,20,homogeneous,4,VTOPA rule,42.229,2378.2,168.92,594.77
+suburban,500,20,homogeneous,5,VTOPA rule,44.937,2389.7,179.75,575.15
+suburban,500,20,homogeneous,6,VTOPA rule,44.512,2597.9,178.05,586.68
+suburban,500,20,homogeneous,7,VTOPA rule,42.526,2729.7,170.1,575.74
+suburban,500,20,homogeneous,8,VTOPA rule,43.956,2432.8,175.82,589.54
+suburban,500,20,homogeneous,9,VTOPA rule,44.067,2593.8,176.27,591.48
+suburban,500,20,homogeneous,10,VTOPA rule,42.866,2417.0,171.46,591.13
+urban,500,20,homogeneous,2,TAPRA,41.821,1721.1,167.28,455.32
+urban,500,20,homogeneous,1,TAPRA,41.198,2314.8,164.79,494.47
+urban,500,20,homogeneous,3,TAPRA,40.852,1944.4,163.41,416.59
+urban,500,20,homogeneous,4,TAPRA,41.914,2258.3,167.66,461.62
+urban,500,20,homogeneous,5,TAPRA,41.706,2096.4,166.82,425.46
+urban,500,20,homogeneous,6,TAPRA,41.738,2174.5,166.95,380.76
+urban,500,20,homogeneous,7,TAPRA,40.35,2183.1,161.4,471.04
+urban,500,20,homogeneous,8,TAPRA,41.945,2191.5,167.78,430.61
+urban,500,20,homogeneous,9,TAPRA,41.77,2093.7,167.08,424.52
+urban,500,20,homogeneous,10,TAPRA,41.363,1877.2,165.45,476.45
+urban,500,20,heterogeneous,1,TAPRA,46.358,2044.2,185.43,944.36
+urban,500,20,heterogeneous,2,TAPRA,42.984,2007.4,171.94,875.22
+urban,500,20,heterogeneous,3,TAPRA,42.022,2302.1,168.09,907.42
+urban,500,20,heterogeneous,4,TAPRA,43.89,2153.6,175.56,882.9
+urban,500,20,heterogeneous,5,TAPRA,44.754,1886.3,179.02,940.9
+urban,500,20,heterogeneous,6,TAPRA,43.783,2338.4,175.13,839.58
+urban,500,20,heterogeneous,7,TAPRA,44.507,1745.0,178.03,902.72
+urban,500,20,heterogeneous,8,TAPRA,44.391,1846.1,177.57,853.51
+urban,500,20,heterogeneous,9,TAPRA,43.418,2046.5,173.67,923.59
+urban,500,20,heterogeneous,10,TAPRA,43.602,2052.4,174.41,869.52
+suburban,500,20,homogeneous,1,TAPRA,42.807,2434.0,171.23,618.75
+suburban,500,20,homogeneous,2,TAPRA,42.432,2251.1,169.73,637.16
+suburban,500,20,homogeneous,4,TAPRA,42.246,2264.9,168.98,643.32
+suburban,500,20,homogeneous,3,TAPRA,43.395,2270.6,173.58,632.21
+suburban,500,20,homogeneous,5,TAPRA,42.827,2387.9,171.31,655.89
+suburban,500,20,homogeneous,6,TAPRA,42.771,2129.4,171.08,664.73
+suburban,500,20,homogeneous,8,TAPRA,43.569,2488.8,174.27,627.75
+suburban,500,20,homogeneous,7,TAPRA,42.355,2269.5,169.42,621.17
+suburban,500,20,homogeneous,9,TAPRA,43.26,2388.1,173.04,638.34
+suburban,500,20,homogeneous,10,TAPRA,43.232,2346.0,172.93,636.96

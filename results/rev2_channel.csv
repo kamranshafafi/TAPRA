@@ -1,0 +1,901 @@
+env,area,nodes,traffic,seed,method,channel,served_share,outage
+urban,500,20,homogeneous,1,TAPRA,A2G (planner model),0.5905208805690895,0.4094
+urban,500,20,homogeneous,1,TAPRA,A2G + shadowing,0.5741744816900293,0.434
+urban,500,20,homogeneous,1,TAPRA,ITU-R P.1411,0.6047946930822059,0.3978
+urban,500,20,homogeneous,1,Full search every slot,A2G (planner model),0.5951768198398936,0.41
+urban,500,20,homogeneous,1,Full search every slot,A2G + shadowing,0.579411115244128,0.426
+urban,500,20,homogeneous,1,Full search every slot,ITU-R P.1411,0.6142438606963667,0.3856
+urban,500,20,homogeneous,1,VTOPA rule,A2G (planner model),0.5596550867198974,0.4462
+urban,500,20,homogeneous,1,VTOPA rule,A2G + shadowing,0.5494187728166718,0.4534
+urban,500,20,homogeneous,1,VTOPA rule,ITU-R P.1411,0.5840012158290873,0.4158
+urban,500,20,homogeneous,1,Traffic centroid,A2G (planner model),0.383,0.617
+urban,500,20,homogeneous,1,Traffic centroid,A2G + shadowing,0.3838000000000001,0.6162
+urban,500,20,homogeneous,1,Traffic centroid,ITU-R P.1411,0.3894,0.6106
+urban,500,20,homogeneous,1,Fixed rooftop AP,A2G (planner model),0.19479999999999997,0.8052
+urban,500,20,homogeneous,1,Fixed rooftop AP,A2G + shadowing,0.1992,0.8008
+urban,500,20,homogeneous,1,Fixed rooftop AP,ITU-R P.1411,0.1992,0.8008
+urban,500,20,homogeneous,2,TAPRA,A2G (planner model),0.5511597669332373,0.4618
+urban,500,20,homogeneous,2,TAPRA,A2G + shadowing,0.536595940782238,0.466
+urban,500,20,homogeneous,2,TAPRA,ITU-R P.1411,0.5753096936678183,0.4274
+urban,500,20,homogeneous,2,Full search every slot,A2G (planner model),0.5461486237806955,0.464
+urban,500,20,homogeneous,2,Full search every slot,A2G + shadowing,0.5328894995844312,0.4698
+urban,500,20,homogeneous,2,Full search every slot,ITU-R P.1411,0.5750924525246633,0.4336
+urban,500,20,homogeneous,2,VTOPA rule,A2G (planner model),0.49367861126753776,0.506
+urban,500,20,homogeneous,2,VTOPA rule,A2G + shadowing,0.4899424179403303,0.51
+urban,500,20,homogeneous,2,VTOPA rule,ITU-R P.1411,0.52776544,0.4722
+urban,500,20,homogeneous,2,Traffic centroid,A2G (planner model),0.32339999999999997,0.6766
+urban,500,20,homogeneous,2,Traffic centroid,A2G + shadowing,0.32839999999999997,0.6716
+urban,500,20,homogeneous,2,Traffic centroid,ITU-R P.1411,0.342,0.658
+urban,500,20,homogeneous,2,Fixed rooftop AP,A2G (planner model),0.04,0.96
+urban,500,20,homogeneous,2,Fixed rooftop AP,A2G + shadowing,0.045,0.955
+urban,500,20,homogeneous,2,Fixed rooftop AP,ITU-R P.1411,0.04240000000000001,0.9576
+urban,500,20,homogeneous,3,TAPRA,A2G (planner model),0.4915356975838086,0.514
+urban,500,20,homogeneous,3,TAPRA,A2G + shadowing,0.47340656472811066,0.5288
+urban,500,20,homogeneous,3,TAPRA,ITU-R P.1411,0.5137769600000002,0.4862
+urban,500,20,homogeneous,3,Full search every slot,A2G (planner model),0.4873971495417608,0.515
+urban,500,20,homogeneous,3,Full search every slot,A2G + shadowing,0.474920621721065,0.525
+urban,500,20,homogeneous,3,Full search every slot,ITU-R P.1411,0.509,0.491
+urban,500,20,homogeneous,3,VTOPA rule,A2G (planner model),0.4244,0.5756
+urban,500,20,homogeneous,3,VTOPA rule,A2G + shadowing,0.41376301831059153,0.5862
+urban,500,20,homogeneous,3,VTOPA rule,ITU-R P.1411,0.4446,0.5554
+urban,500,20,homogeneous,3,Traffic centroid,A2G (planner model),0.1768,0.8232
+urban,500,20,homogeneous,3,Traffic centroid,A2G + shadowing,0.1794,0.8206
+urban,500,20,homogeneous,3,Traffic centroid,ITU-R P.1411,0.184,0.816
+urban,500,20,homogeneous,3,Fixed rooftop AP,A2G (planner model),0.0342,0.9658
+urban,500,20,homogeneous,3,Fixed rooftop AP,A2G + shadowing,0.035800000000000005,0.9642
+urban,500,20,homogeneous,3,Fixed rooftop AP,ITU-R P.1411,0.0342,0.9658
+urban,500,20,homogeneous,4,TAPRA,A2G (planner model),0.5695591583160065,0.4304
+urban,500,20,homogeneous,4,TAPRA,A2G + shadowing,0.5391043226953275,0.4608
+urban,500,20,homogeneous,4,TAPRA,ITU-R P.1411,0.5854,0.4146
+urban,500,20,homogeneous,4,Full search every slot,A2G (planner model),0.5905260620876033,0.4094
+urban,500,20,homogeneous,4,Full search every slot,A2G + shadowing,0.5648132450198833,0.4408
+urban,500,20,homogeneous,4,Full search every slot,ITU-R P.1411,0.6081424000000001,0.3918
+urban,500,20,homogeneous,4,VTOPA rule,A2G (planner model),0.544,0.456
+urban,500,20,homogeneous,4,VTOPA rule,A2G + shadowing,0.5311884800000001,0.4688
+urban,500,20,homogeneous,4,VTOPA rule,ITU-R P.1411,0.5624,0.4376
+urban,500,20,homogeneous,4,Traffic centroid,A2G (planner model),0.32519999999999993,0.6748
+urban,500,20,homogeneous,4,Traffic centroid,A2G + shadowing,0.32239999999999996,0.6776
+urban,500,20,homogeneous,4,Traffic centroid,ITU-R P.1411,0.3374,0.6626
+urban,500,20,homogeneous,4,Fixed rooftop AP,A2G (planner model),0.11100000000000002,0.889
+urban,500,20,homogeneous,4,Fixed rooftop AP,A2G + shadowing,0.119,0.881
+urban,500,20,homogeneous,4,Fixed rooftop AP,ITU-R P.1411,0.1164,0.8836
+urban,500,20,homogeneous,5,TAPRA,A2G (planner model),0.5059884800000001,0.494
+urban,500,20,homogeneous,5,TAPRA,A2G + shadowing,0.49518848000000004,0.5048
+urban,500,20,homogeneous,5,TAPRA,ITU-R P.1411,0.538728,0.4612
+urban,500,20,homogeneous,5,Full search every slot,A2G (planner model),0.5249035200000001,0.475
+urban,500,20,homogeneous,5,Full search every slot,A2G + shadowing,0.51734096,0.4826
+urban,500,20,homogeneous,5,Full search every slot,ITU-R P.1411,0.55386608,0.446
+urban,500,20,homogeneous,5,VTOPA rule,A2G (planner model),0.48612712380413564,0.5138
+urban,500,20,homogeneous,5,VTOPA rule,A2G + shadowing,0.4795523599656595,0.523
+urban,500,20,homogeneous,5,VTOPA rule,ITU-R P.1411,0.5201999999999999,0.4798
+urban,500,20,homogeneous,5,Traffic centroid,A2G (planner model),0.25939999999999996,0.7406
+urban,500,20,homogeneous,5,Traffic centroid,A2G + shadowing,0.26739999999999997,0.7326
+urban,500,20,homogeneous,5,Traffic centroid,ITU-R P.1411,0.276,0.724
+urban,500,20,homogeneous,5,Fixed rooftop AP,A2G (planner model),0.0242,0.9758
+urban,500,20,homogeneous,5,Fixed rooftop AP,A2G + shadowing,0.027800000000000002,0.9722
+urban,500,20,homogeneous,5,Fixed rooftop AP,ITU-R P.1411,0.0242,0.9758
+urban,500,20,homogeneous,6,TAPRA,A2G (planner model),0.44079999999999997,0.5592
+urban,500,20,homogeneous,6,TAPRA,A2G + shadowing,0.42810322906548354,0.5718
+urban,500,20,homogeneous,6,TAPRA,ITU-R P.1411,0.4714,0.5286
+urban,500,20,homogeneous,6,Full search every slot,A2G (planner model),0.45077696,0.5492
+urban,500,20,homogeneous,6,Full search every slot,A2G + shadowing,0.44178848000000004,0.5582
+urban,500,20,homogeneous,6,Full search every slot,ITU-R P.1411,0.4823769600000001,0.5176
+urban,500,20,homogeneous,6,VTOPA rule,A2G (planner model),0.39840000000000003,0.6016
+urban,500,20,homogeneous,6,VTOPA rule,A2G + shadowing,0.40069856614149507,0.5992
+urban,500,20,homogeneous,6,VTOPA rule,ITU-R P.1411,0.4358000000000001,0.5642
+urban,500,20,homogeneous,6,Traffic centroid,A2G (planner model),0.2362,0.7638
+urban,500,20,homogeneous,6,Traffic centroid,A2G + shadowing,0.2416,0.7584
+urban,500,20,homogeneous,6,Traffic centroid,ITU-R P.1411,0.24559999999999998,0.7544
+urban,500,20,homogeneous,6,Fixed rooftop AP,A2G (planner model),0.1274,0.8726
+urban,500,20,homogeneous,6,Fixed rooftop AP,A2G + shadowing,0.13260000000000002,0.8674
+urban,500,20,homogeneous,6,Fixed rooftop AP,ITU-R P.1411,0.12979999999999997,0.8702
+urban,500,20,homogeneous,7,TAPRA,A2G (planner model),0.5465124312219918,0.4588
+urban,500,20,homogeneous,7,TAPRA,A2G + shadowing,0.5232208952370897,0.4796
+urban,500,20,homogeneous,7,TAPRA,ITU-R P.1411,0.5763604831764266,0.429
+urban,500,20,homogeneous,7,Full search every slot,A2G (planner model),0.557619859126841,0.4448
+urban,500,20,homogeneous,7,Full search every slot,A2G + shadowing,0.53837696,0.4616
+urban,500,20,homogeneous,7,Full search every slot,ITU-R P.1411,0.5853664062844012,0.4144
+urban,500,20,homogeneous,7,VTOPA rule,A2G (planner model),0.5146915217106439,0.4852
+urban,500,20,homogeneous,7,VTOPA rule,A2G + shadowing,0.49739999999999995,0.5026
+urban,500,20,homogeneous,7,VTOPA rule,ITU-R P.1411,0.5477571979380302,0.4522
+urban,500,20,homogeneous,7,Traffic centroid,A2G (planner model),0.28979999999999995,0.7102
+urban,500,20,homogeneous,7,Traffic centroid,A2G + shadowing,0.29679999999999995,0.7032
+urban,500,20,homogeneous,7,Traffic centroid,ITU-R P.1411,0.31039999999999995,0.6896
+urban,500,20,homogeneous,7,Fixed rooftop AP,A2G (planner model),0.0454,0.9546
+urban,500,20,homogeneous,7,Fixed rooftop AP,A2G + shadowing,0.052,0.948
+urban,500,20,homogeneous,7,Fixed rooftop AP,ITU-R P.1411,0.053,0.947
+urban,500,20,homogeneous,8,TAPRA,A2G (planner model),0.527928120432236,0.4744
+urban,500,20,homogeneous,8,TAPRA,A2G + shadowing,0.5042950583146948,0.498
+urban,500,20,homogeneous,8,TAPRA,ITU-R P.1411,0.5414448155928016,0.4584
+urban,500,20,homogeneous,8,Full search every slot,A2G (planner model),0.540586100067137,0.467
+urban,500,20,homogeneous,8,Full search every slot,A2G + shadowing,0.5166618347774206,0.4856
+urban,500,20,homogeneous,8,Full search every slot,ITU-R P.1411,0.5543510594420051,0.4484
+urban,500,20,homogeneous,8,VTOPA rule,A2G (planner model),0.49724345834354994,0.5072
+urban,500,20,homogeneous,8,VTOPA rule,A2G + shadowing,0.4768963309132358,0.5256
+urban,500,20,homogeneous,8,VTOPA rule,ITU-R P.1411,0.5120688984498905,0.4982
+urban,500,20,homogeneous,8,Traffic centroid,A2G (planner model),0.25839999999999996,0.7416
+urban,500,20,homogeneous,8,Traffic centroid,A2G + shadowing,0.25660000000000005,0.7434
+urban,500,20,homogeneous,8,Traffic centroid,ITU-R P.1411,0.26239999999999997,0.7376
+urban,500,20,homogeneous,8,Fixed rooftop AP,A2G (planner model),0.1166,0.8834
+urban,500,20,homogeneous,8,Fixed rooftop AP,A2G + shadowing,0.1202,0.8798
+urban,500,20,homogeneous,8,Fixed rooftop AP,ITU-R P.1411,0.1166,0.8834
+urban,500,20,homogeneous,9,TAPRA,A2G (planner model),0.5116,0.4884
+urban,500,20,homogeneous,9,TAPRA,A2G + shadowing,0.504,0.496
+urban,500,20,homogeneous,9,TAPRA,ITU-R P.1411,0.53,0.47
+urban,500,20,homogeneous,9,Full search every slot,A2G (planner model),0.5275828657819158,0.4724
+urban,500,20,homogeneous,9,Full search every slot,A2G + shadowing,0.5272,0.4728
+urban,500,20,homogeneous,9,Full search every slot,ITU-R P.1411,0.5582,0.4418
+urban,500,20,homogeneous,9,VTOPA rule,A2G (planner model),0.4614,0.5386
+urban,500,20,homogeneous,9,VTOPA rule,A2G + shadowing,0.4624854466992848,0.5374
+urban,500,20,homogeneous,9,VTOPA rule,ITU-R P.1411,0.49258848,0.5074
+urban,500,20,homogeneous,9,Traffic centroid,A2G (planner model),0.26979999999999993,0.7302
+urban,500,20,homogeneous,9,Traffic centroid,A2G + shadowing,0.2804,0.7196
+urban,500,20,homogeneous,9,Traffic centroid,ITU-R P.1411,0.29159999999999997,0.7084
+urban,500,20,homogeneous,9,Fixed rooftop AP,A2G (planner model),0.1376,0.8624
+urban,500,20,homogeneous,9,Fixed rooftop AP,A2G + shadowing,0.14539999999999997,0.8546
+urban,500,20,homogeneous,9,Fixed rooftop AP,ITU-R P.1411,0.1434,0.8566
+urban,500,20,homogeneous,10,TAPRA,A2G (planner model),0.5749699169183576,0.4308
+urban,500,20,homogeneous,10,TAPRA,A2G + shadowing,0.5479744381134081,0.452
+urban,500,20,homogeneous,10,TAPRA,ITU-R P.1411,0.5994544341653134,0.403
+urban,500,20,homogeneous,10,VTOPA rule,A2G (planner model),0.5326566747188711,0.4672
+urban,500,20,homogeneous,10,VTOPA rule,A2G + shadowing,0.5147308800000001,0.4852
+urban,500,20,homogeneous,10,VTOPA rule,ITU-R P.1411,0.5615498567166772,0.441
+urban,500,20,homogeneous,10,Full search every slot,A2G (planner model),0.593542663349739,0.4062
+urban,500,20,homogeneous,10,Full search every slot,A2G + shadowing,0.5671105743039168,0.4356
+urban,500,20,homogeneous,10,Full search every slot,ITU-R P.1411,0.621140911281964,0.385
+urban,500,20,homogeneous,10,Traffic centroid,A2G (planner model),0.237,0.763
+urban,500,20,homogeneous,10,Traffic centroid,A2G + shadowing,0.23759999999999998,0.7624
+urban,500,20,homogeneous,10,Traffic centroid,ITU-R P.1411,0.25,0.75
+urban,500,20,homogeneous,10,Fixed rooftop AP,A2G (planner model),0.0406,0.9594
+urban,500,20,homogeneous,10,Fixed rooftop AP,A2G + shadowing,0.043199999999999995,0.9568
+urban,500,20,homogeneous,10,Fixed rooftop AP,ITU-R P.1411,0.0406,0.9594
+urban,500,20,heterogeneous,1,TAPRA,A2G (planner model),0.4919209782933853,0.6448
+urban,500,20,heterogeneous,1,TAPRA,A2G + shadowing,0.46420599709413823,0.7342
+urban,500,20,heterogeneous,1,TAPRA,ITU-R P.1411,0.5075989199288055,0.6168
+urban,500,20,heterogeneous,1,Full search every slot,A2G (planner model),0.4971794127150719,0.6268
+urban,500,20,heterogeneous,1,Full search every slot,A2G + shadowing,0.46966088377069204,0.716
+urban,500,20,heterogeneous,1,Full search every slot,ITU-R P.1411,0.5121200988124801,0.5986
+urban,500,20,heterogeneous,1,Traffic centroid,A2G (planner model),0.3440805355776835,0.7204
+urban,500,20,heterogeneous,1,Traffic centroid,A2G + shadowing,0.3342278311980923,0.7546
+urban,500,20,heterogeneous,1,Traffic centroid,ITU-R P.1411,0.35825969934541,0.6936
+urban,500,20,heterogeneous,1,VTOPA rule,A2G (planner model),0.4354733432888903,0.7464
+urban,500,20,heterogeneous,1,VTOPA rule,A2G + shadowing,0.41891385842204254,0.7848
+urban,500,20,heterogeneous,1,VTOPA rule,ITU-R P.1411,0.45840146868351894,0.6294
+urban,500,20,heterogeneous,1,Fixed rooftop AP,A2G (planner model),0.10815384615384616,0.8974
+urban,500,20,heterogeneous,1,Fixed rooftop AP,A2G + shadowing,0.11162403627250025,0.8948
+urban,500,20,heterogeneous,1,Fixed rooftop AP,ITU-R P.1411,0.11161538461538462,0.8942
+urban,500,20,heterogeneous,2,TAPRA,A2G (planner model),0.5258726132597785,0.53
+urban,500,20,heterogeneous,2,TAPRA,A2G + shadowing,0.5011934607094596,0.6334
+urban,500,20,heterogeneous,2,TAPRA,ITU-R P.1411,0.5350403341278704,0.5606
+urban,500,20,heterogeneous,2,Full search every slot,A2G (planner model),0.558763378690546,0.5214
+urban,500,20,heterogeneous,2,Full search every slot,A2G + shadowing,0.5396274902539983,0.6082
+urban,500,20,heterogeneous,2,Full search every slot,ITU-R P.1411,0.5718715200560109,0.4948
+urban,500,20,heterogeneous,2,VTOPA rule,A2G (planner model),0.503739704624269,0.6492
+urban,500,20,heterogeneous,2,VTOPA rule,A2G + shadowing,0.47806756316077054,0.7524
+urban,500,20,heterogeneous,2,VTOPA rule,ITU-R P.1411,0.5186983493144321,0.622
+urban,500,20,heterogeneous,2,Traffic centroid,A2G (planner model),0.35344028369338354,0.6872
+urban,500,20,heterogeneous,2,Traffic centroid,A2G + shadowing,0.3425989603933815,0.7254
+urban,500,20,heterogeneous,2,Traffic centroid,ITU-R P.1411,0.3613523041144894,0.6814
+urban,500,20,heterogeneous,2,Fixed rooftop AP,A2G (planner model),0.07904761904761903,0.9232
+urban,500,20,heterogeneous,2,Fixed rooftop AP,A2G + shadowing,0.08523809523809522,0.9186
+urban,500,20,heterogeneous,2,Fixed rooftop AP,ITU-R P.1411,0.07904761904761903,0.9232
+urban,500,20,heterogeneous,3,TAPRA,A2G (planner model),0.4396611846949743,0.6902
+urban,500,20,heterogeneous,3,TAPRA,A2G + shadowing,0.4127107007800419,0.772
+urban,500,20,heterogeneous,3,TAPRA,ITU-R P.1411,0.4523290960017363,0.7086
+urban,500,20,heterogeneous,3,Full search every slot,A2G (planner model),0.4511264631063228,0.658
+urban,500,20,heterogeneous,3,Full search every slot,A2G + shadowing,0.42147313290167004,0.7756
+urban,500,20,heterogeneous,3,Full search every slot,ITU-R P.1411,0.4705432781562851,0.6482
+urban,500,20,heterogeneous,3,VTOPA rule,A2G (planner model),0.41498618723083575,0.7054
+urban,500,20,heterogeneous,3,VTOPA rule,A2G + shadowing,0.3962411598909993,0.7832
+urban,500,20,heterogeneous,3,VTOPA rule,ITU-R P.1411,0.43449838325590706,0.6932
+urban,500,20,heterogeneous,3,Traffic centroid,A2G (planner model),0.2626410971262054,0.752
+urban,500,20,heterogeneous,3,Traffic centroid,A2G + shadowing,0.25885256041197924,0.7708
+urban,500,20,heterogeneous,3,Traffic centroid,ITU-R P.1411,0.27668264788640984,0.7462
+urban,500,20,heterogeneous,3,Fixed rooftop AP,A2G (planner model),0.12232000000000003,0.8766
+urban,500,20,heterogeneous,3,Fixed rooftop AP,A2G + shadowing,0.12864,0.8698
+urban,500,20,heterogeneous,3,Fixed rooftop AP,ITU-R P.1411,0.12648,0.8738
+urban,500,20,heterogeneous,4,TAPRA,A2G (planner model),0.4577011196715494,0.642
+urban,500,20,heterogeneous,4,TAPRA,A2G + shadowing,0.42580151372143005,0.7764
+urban,500,20,heterogeneous,4,TAPRA,ITU-R P.1411,0.46751123564696845,0.6436
+urban,500,20,heterogeneous,4,Full search every slot,A2G (planner model),0.45759287311469754,0.6722
+urban,500,20,heterogeneous,4,Full search every slot,A2G + shadowing,0.42736052156740045,0.782
+urban,500,20,heterogeneous,4,Full search every slot,ITU-R P.1411,0.46801633007225557,0.6898
+urban,500,20,heterogeneous,4,VTOPA rule,A2G (planner model),0.4350132473270779,0.6806
+urban,500,20,heterogeneous,4,VTOPA rule,A2G + shadowing,0.414045636603111,0.7516
+urban,500,20,heterogeneous,4,VTOPA rule,ITU-R P.1411,0.4489702082363961,0.6392
+urban,500,20,heterogeneous,4,Traffic centroid,A2G (planner model),0.3751827773529953,0.6874
+urban,500,20,heterogeneous,4,Traffic centroid,A2G + shadowing,0.36240345970129245,0.7458
+urban,500,20,heterogeneous,4,Traffic centroid,ITU-R P.1411,0.3899303057636936,0.6892
+urban,500,20,heterogeneous,4,Fixed rooftop AP,A2G (planner model),0.13281632653061223,0.8888
+urban,500,20,heterogeneous,4,Fixed rooftop AP,A2G + shadowing,0.13423027525842648,0.8868
+urban,500,20,heterogeneous,4,Fixed rooftop AP,ITU-R P.1411,0.13787755102040813,0.8842
+urban,500,20,heterogeneous,5,TAPRA,A2G (planner model),0.46266960901494164,0.6532
+urban,500,20,heterogeneous,5,TAPRA,A2G + shadowing,0.43081715057483877,0.7798
+urban,500,20,heterogeneous,5,TAPRA,ITU-R P.1411,0.47361601670151376,0.626
+urban,500,20,heterogeneous,5,Full search every slot,A2G (planner model),0.451650786728303,0.639
+urban,500,20,heterogeneous,5,Full search every slot,A2G + shadowing,0.40982438716693426,0.7998
+urban,500,20,heterogeneous,5,Full search every slot,ITU-R P.1411,0.4614469650809954,0.6314
+urban,500,20,heterogeneous,5,VTOPA rule,A2G (planner model),0.42796124109863404,0.7426
+urban,500,20,heterogeneous,5,VTOPA rule,A2G + shadowing,0.4056072895433537,0.8096
+urban,500,20,heterogeneous,5,VTOPA rule,ITU-R P.1411,0.4504819490270284,0.6566
+urban,500,20,heterogeneous,5,Traffic centroid,A2G (planner model),0.3359133579563561,0.7028
+urban,500,20,heterogeneous,5,Traffic centroid,A2G + shadowing,0.32582603785609676,0.7416
+urban,500,20,heterogeneous,5,Traffic centroid,ITU-R P.1411,0.3478261374849841,0.6898
+urban,500,20,heterogeneous,5,Fixed rooftop AP,A2G (planner model),0.033962264150943396,0.9698
+urban,500,20,heterogeneous,5,Fixed rooftop AP,A2G + shadowing,0.036452830188679244,0.968
+urban,500,20,heterogeneous,5,Fixed rooftop AP,ITU-R P.1411,0.03509433962264151,0.9688
+urban,500,20,heterogeneous,6,TAPRA,A2G (planner model),0.3996213513605359,0.681
+urban,500,20,heterogeneous,6,TAPRA,A2G + shadowing,0.3664345047072107,0.7904
+urban,500,20,heterogeneous,6,TAPRA,ITU-R P.1411,0.4095179164314732,0.7144
+urban,500,20,heterogeneous,6,Full search every slot,A2G (planner model),0.3914479007696993,0.691
+urban,500,20,heterogeneous,6,Full search every slot,A2G + shadowing,0.3590570953689628,0.783
+urban,500,20,heterogeneous,6,Full search every slot,ITU-R P.1411,0.4075126432292135,0.704
+urban,500,20,heterogeneous,6,VTOPA rule,A2G (planner model),0.3718649354663845,0.7596
+urban,500,20,heterogeneous,6,VTOPA rule,A2G + shadowing,0.3507851926514515,0.8002
+urban,500,20,heterogeneous,6,VTOPA rule,ITU-R P.1411,0.390814626954391,0.7278
+urban,500,20,heterogeneous,6,Traffic centroid,A2G (planner model),0.23929771970439742,0.7518
+urban,500,20,heterogeneous,6,Traffic centroid,A2G + shadowing,0.23702656416547313,0.7856
+urban,500,20,heterogeneous,6,Traffic centroid,ITU-R P.1411,0.25042783511366107,0.747
+urban,500,20,heterogeneous,6,Fixed rooftop AP,A2G (planner model),0.04271698113207548,0.9558
+urban,500,20,heterogeneous,6,Fixed rooftop AP,A2G + shadowing,0.04890566037735849,0.9514
+urban,500,20,heterogeneous,6,Fixed rooftop AP,ITU-R P.1411,0.04271698113207548,0.9558
+urban,500,20,heterogeneous,7,TAPRA,A2G (planner model),0.46958238413557174,0.632
+urban,500,20,heterogeneous,7,TAPRA,A2G + shadowing,0.43509039410905737,0.7498
+urban,500,20,heterogeneous,7,TAPRA,ITU-R P.1411,0.48168831233781845,0.6146
+urban,500,20,heterogeneous,7,Full search every slot,A2G (planner model),0.4671413356962654,0.6134
+urban,500,20,heterogeneous,7,Full search every slot,A2G + shadowing,0.4327030852686182,0.7606
+urban,500,20,heterogeneous,7,Full search every slot,ITU-R P.1411,0.47534103505902403,0.6254
+urban,500,20,heterogeneous,7,VTOPA rule,A2G (planner model),0.42486286988520783,0.729
+urban,500,20,heterogeneous,7,VTOPA rule,A2G + shadowing,0.40226357374162325,0.783
+urban,500,20,heterogeneous,7,VTOPA rule,ITU-R P.1411,0.4429635750679787,0.6346
+urban,500,20,heterogeneous,7,Traffic centroid,A2G (planner model),0.2568347757546976,0.7552
+urban,500,20,heterogeneous,7,Traffic centroid,A2G + shadowing,0.25872919367254493,0.7736
+urban,500,20,heterogeneous,7,Traffic centroid,ITU-R P.1411,0.2657248955093258,0.746
+urban,500,20,heterogeneous,7,Fixed rooftop AP,A2G (planner model),0.08203921568627451,0.9204
+urban,500,20,heterogeneous,7,Fixed rooftop AP,A2G + shadowing,0.08549019607843136,0.9158
+urban,500,20,heterogeneous,7,Fixed rooftop AP,ITU-R P.1411,0.08517647058823528,0.9168
+urban,500,20,heterogeneous,8,TAPRA,A2G (planner model),0.4659315204260087,0.5966
+urban,500,20,heterogeneous,8,TAPRA,A2G + shadowing,0.4387724916601403,0.6898
+urban,500,20,heterogeneous,8,TAPRA,ITU-R P.1411,0.4767865715256099,0.562
+urban,500,20,heterogeneous,8,Full search every slot,A2G (planner model),0.4678397997523041,0.6186
+urban,500,20,heterogeneous,8,Full search every slot,A2G + shadowing,0.4378988313179414,0.7006
+urban,500,20,heterogeneous,8,Full search every slot,ITU-R P.1411,0.47494878848294614,0.5856
+urban,500,20,heterogeneous,8,VTOPA rule,A2G (planner model),0.41993741520383376,0.6732
+urban,500,20,heterogeneous,8,VTOPA rule,A2G + shadowing,0.39886267167746725,0.7286
+urban,500,20,heterogeneous,8,VTOPA rule,ITU-R P.1411,0.43794963204809356,0.6234
+urban,500,20,heterogeneous,8,Traffic centroid,A2G (planner model),0.3111197568124197,0.6834
+urban,500,20,heterogeneous,8,Traffic centroid,A2G + shadowing,0.29220639119792885,0.7438
+urban,500,20,heterogeneous,8,Traffic centroid,ITU-R P.1411,0.3165391305936376,0.6734
+urban,500,20,heterogeneous,8,Fixed rooftop AP,A2G (planner model),0.1514166666666667,0.843
+urban,500,20,heterogeneous,8,Fixed rooftop AP,A2G + shadowing,0.1444416292780804,0.8492
+urban,500,20,heterogeneous,8,Fixed rooftop AP,ITU-R P.1411,0.15175,0.8426
+urban,500,20,heterogeneous,9,Full search every slot,A2G (planner model),0.4901800363198699,0.6262
+urban,500,20,heterogeneous,9,Full search every slot,A2G + shadowing,0.4648870153645008,0.7262
+urban,500,20,heterogeneous,9,Full search every slot,ITU-R P.1411,0.49783426158416616,0.6376
+urban,500,20,heterogeneous,9,TAPRA,A2G (planner model),0.4835987994939344,0.6028
+urban,500,20,heterogeneous,9,TAPRA,A2G + shadowing,0.4540785848679777,0.7386
+urban,500,20,heterogeneous,9,TAPRA,ITU-R P.1411,0.4939666694180596,0.6074
+urban,500,20,heterogeneous,9,VTOPA rule,A2G (planner model),0.4525534210286052,0.7
+urban,500,20,heterogeneous,9,VTOPA rule,A2G + shadowing,0.43517092214128705,0.7162
+urban,500,20,heterogeneous,9,VTOPA rule,ITU-R P.1411,0.470337176640379,0.6228
+urban,500,20,heterogeneous,9,Traffic centroid,A2G (planner model),0.35313909260009885,0.6768
+urban,500,20,heterogeneous,9,Traffic centroid,A2G + shadowing,0.3474110870941861,0.7136
+urban,500,20,heterogeneous,9,Traffic centroid,ITU-R P.1411,0.3585921669600206,0.6574
+urban,500,20,heterogeneous,9,Fixed rooftop AP,A2G (planner model),0.18,0.837
+urban,500,20,heterogeneous,9,Fixed rooftop AP,A2G + shadowing,0.17921395518525104,0.8418
+urban,500,20,heterogeneous,9,Fixed rooftop AP,ITU-R P.1411,0.184,0.8318
+urban,500,20,heterogeneous,10,TAPRA,A2G (planner model),0.5397663311376276,0.5364
+urban,500,20,heterogeneous,10,TAPRA,A2G + shadowing,0.5241431815359867,0.6194
+urban,500,20,heterogeneous,10,TAPRA,ITU-R P.1411,0.5602534433857674,0.5898
+urban,500,20,heterogeneous,10,Full search every slot,A2G (planner model),0.5469409979747372,0.5402
+urban,500,20,heterogeneous,10,Full search every slot,A2G + shadowing,0.5255747928850303,0.6434
+urban,500,20,heterogeneous,10,Full search every slot,ITU-R P.1411,0.5652343588176124,0.6062
+urban,500,20,heterogeneous,10,VTOPA rule,A2G (planner model),0.5156305746521684,0.6444
+urban,500,20,heterogeneous,10,VTOPA rule,A2G + shadowing,0.505026781073817,0.6558
+urban,500,20,heterogeneous,10,VTOPA rule,ITU-R P.1411,0.5396992659418086,0.6014
+urban,500,20,heterogeneous,10,Traffic centroid,A2G (planner model),0.4042061456245363,0.6168
+urban,500,20,heterogeneous,10,Traffic centroid,A2G + shadowing,0.4061616477034596,0.6226
+urban,500,20,heterogeneous,10,Traffic centroid,ITU-R P.1411,0.4213478991593404,0.602
+urban,500,20,heterogeneous,10,Fixed rooftop AP,A2G (planner model),0.0918048780487805,0.8838
+urban,500,20,heterogeneous,10,Fixed rooftop AP,A2G + shadowing,0.0946341463414634,0.8814
+urban,500,20,heterogeneous,10,Fixed rooftop AP,ITU-R P.1411,0.0918048780487805,0.8838
+urban,1000,50,homogeneous,1,TAPRA,A2G (planner model),0.2463574437194622,0.75752
+urban,1000,50,homogeneous,1,TAPRA,A2G + shadowing,0.22580481955389237,0.77952
+urban,1000,50,homogeneous,1,TAPRA,ITU-R P.1411,0.2535152244386091,0.74744
+urban,1000,50,homogeneous,1,Full search every slot,A2G (planner model),0.2497308598990136,0.75848
+urban,1000,50,homogeneous,1,Full search every slot,A2G + shadowing,0.23200598123718089,0.77344
+urban,1000,50,homogeneous,1,Full search every slot,ITU-R P.1411,0.25727190658182525,0.74488
+urban,1000,50,homogeneous,1,VTOPA rule,A2G (planner model),0.1650961646290314,0.84912
+urban,1000,50,homogeneous,1,VTOPA rule,A2G + shadowing,0.14616,0.85384
+urban,1000,50,homogeneous,1,VTOPA rule,ITU-R P.1411,0.17014482354062135,0.8336
+urban,1000,50,homogeneous,1,Traffic centroid,A2G (planner model),0.13119132403500186,0.87712
+urban,1000,50,homogeneous,1,Traffic centroid,A2G + shadowing,0.11690504951243005,0.884
+urban,1000,50,homogeneous,1,Traffic centroid,ITU-R P.1411,0.13418892821405107,0.86768
+urban,1000,50,homogeneous,1,Fixed rooftop AP,A2G (planner model),0.03688000000000001,0.96312
+urban,1000,50,homogeneous,1,Fixed rooftop AP,A2G + shadowing,0.035679999999999996,0.96432
+urban,1000,50,homogeneous,1,Fixed rooftop AP,ITU-R P.1411,0.03776,0.96224
+urban,1000,50,homogeneous,2,TAPRA,A2G (planner model),0.25660116264389227,0.76656
+urban,1000,50,homogeneous,2,TAPRA,A2G + shadowing,0.23551183323816188,0.77064
+urban,1000,50,homogeneous,2,TAPRA,ITU-R P.1411,0.2663184980088577,0.73648
+urban,1000,50,homogeneous,2,Full search every slot,A2G (planner model),0.2588051300453245,0.75776
+urban,1000,50,homogeneous,2,Full search every slot,A2G + shadowing,0.24043938303388002,0.76568
+urban,1000,50,homogeneous,2,Full search every slot,ITU-R P.1411,0.26600517672166984,0.73928
+urban,1000,50,homogeneous,2,VTOPA rule,A2G (planner model),0.19396586531570242,0.81776
+urban,1000,50,homogeneous,2,VTOPA rule,A2G + shadowing,0.17550675911221222,0.8256
+urban,1000,50,homogeneous,2,VTOPA rule,ITU-R P.1411,0.1986591604789624,0.81
+urban,1000,50,homogeneous,2,Fixed rooftop AP,A2G (planner model),0.07496000000000001,0.92504
+urban,1000,50,homogeneous,2,Fixed rooftop AP,A2G + shadowing,0.06888,0.93112
+urban,1000,50,homogeneous,2,Fixed rooftop AP,ITU-R P.1411,0.07384,0.92616
+urban,1000,50,homogeneous,2,Traffic centroid,A2G (planner model),0.14256,0.85744
+urban,1000,50,homogeneous,2,Traffic centroid,A2G + shadowing,0.13119999999999998,0.8688
+urban,1000,50,homogeneous,2,Traffic centroid,ITU-R P.1411,0.14543999999999999,0.85456
+urban,1000,50,homogeneous,3,TAPRA,A2G (planner model),0.24812785845880636,0.7588
+urban,1000,50,homogeneous,3,TAPRA,A2G + shadowing,0.22862345841816628,0.7736
+urban,1000,50,homogeneous,3,TAPRA,ITU-R P.1411,0.2577781826727143,0.74504
+urban,1000,50,homogeneous,3,Full search every slot,A2G (planner model),0.2475361658671893,0.76192
+urban,1000,50,homogeneous,3,Full search every slot,A2G + shadowing,0.22871683319024702,0.77464
+urban,1000,50,homogeneous,3,Full search every slot,ITU-R P.1411,0.25616845639435804,0.74368
+urban,1000,50,homogeneous,3,VTOPA rule,A2G (planner model),0.1655780328616911,0.848
+urban,1000,50,homogeneous,3,VTOPA rule,A2G + shadowing,0.14552,0.85448
+urban,1000,50,homogeneous,3,VTOPA rule,ITU-R P.1411,0.17209516683890802,0.83272
+urban,1000,50,homogeneous,3,Traffic centroid,A2G (planner model),0.08464,0.91536
+urban,1000,50,homogeneous,3,Traffic centroid,A2G + shadowing,0.07304000000000001,0.92696
+urban,1000,50,homogeneous,3,Traffic centroid,ITU-R P.1411,0.08584,0.91416
+urban,1000,50,homogeneous,3,Fixed rooftop AP,A2G (planner model),0.01584,0.98416
+urban,1000,50,homogeneous,3,Fixed rooftop AP,A2G + shadowing,0.015280000000000002,0.98472
+urban,1000,50,homogeneous,3,Fixed rooftop AP,ITU-R P.1411,0.01584,0.98416
+urban,1000,50,homogeneous,4,TAPRA,A2G (planner model),0.18854652956708678,0.8164
+urban,1000,50,homogeneous,4,TAPRA,A2G + shadowing,0.16816000000000003,0.83184
+urban,1000,50,homogeneous,4,TAPRA,ITU-R P.1411,0.19579220788271925,0.80832
+urban,1000,50,homogeneous,4,Full search every slot,A2G (planner model),0.2005937937913803,0.80968
+urban,1000,50,homogeneous,4,Full search every slot,A2G + shadowing,0.1761091862315594,0.82384
+urban,1000,50,homogeneous,4,Full search every slot,ITU-R P.1411,0.20842568507559464,0.79512
+urban,1000,50,homogeneous,4,VTOPA rule,A2G (planner model),0.16026567918776818,0.85944
+urban,1000,50,homogeneous,4,VTOPA rule,A2G + shadowing,0.12989555369824862,0.87008
+urban,1000,50,homogeneous,4,VTOPA rule,ITU-R P.1411,0.16823446798218084,0.84576
+urban,1000,50,homogeneous,4,Traffic centroid,A2G (planner model),0.06984,0.93016
+urban,1000,50,homogeneous,4,Traffic centroid,A2G + shadowing,0.06352000000000001,0.93648
+urban,1000,50,homogeneous,4,Traffic centroid,ITU-R P.1411,0.07320000000000002,0.9268
+urban,1000,50,homogeneous,4,Fixed rooftop AP,A2G (planner model),0.03264,0.96736
+urban,1000,50,homogeneous,4,Fixed rooftop AP,A2G + shadowing,0.03296,0.96704
+urban,1000,50,homogeneous,4,Fixed rooftop AP,ITU-R P.1411,0.03296000000000001,0.96704
+urban,1000,50,homogeneous,5,TAPRA,A2G (planner model),0.277409414348607,0.76136
+urban,1000,50,homogeneous,5,TAPRA,A2G + shadowing,0.25804132976751565,0.75888
+urban,1000,50,homogeneous,5,TAPRA,ITU-R P.1411,0.28653510415005895,0.73848
+urban,1000,50,homogeneous,5,Full search every slot,A2G (planner model),0.2715377986589986,0.74912
+urban,1000,50,homogeneous,5,Full search every slot,A2G + shadowing,0.2522534821309351,0.76088
+urban,1000,50,homogeneous,5,Full search every slot,ITU-R P.1411,0.27949152167848684,0.73944
+urban,1000,50,homogeneous,5,VTOPA rule,A2G (planner model),0.21746605914929149,0.80888
+urban,1000,50,homogeneous,5,VTOPA rule,A2G + shadowing,0.19439697988263618,0.81088
+urban,1000,50,homogeneous,5,VTOPA rule,ITU-R P.1411,0.2244535923912667,0.79448
+urban,1000,50,homogeneous,5,Traffic centroid,A2G (planner model),0.19052848486334922,0.812
+urban,1000,50,homogeneous,5,Traffic centroid,A2G + shadowing,0.168,0.832
+urban,1000,50,homogeneous,5,Traffic centroid,ITU-R P.1411,0.1926841421384389,0.81288
+urban,1000,50,homogeneous,5,Fixed rooftop AP,A2G (planner model),0.055200000000000006,0.9448
+urban,1000,50,homogeneous,5,Fixed rooftop AP,A2G + shadowing,0.04872,0.95128
+urban,1000,50,homogeneous,5,Fixed rooftop AP,ITU-R P.1411,0.04992,0.95008
+urban,1000,50,homogeneous,6,TAPRA,A2G (planner model),0.21857611378198297,0.79296
+urban,1000,50,homogeneous,6,TAPRA,A2G + shadowing,0.19700121541999424,0.80392
+urban,1000,50,homogeneous,6,TAPRA,ITU-R P.1411,0.22541275540889638,0.77952
+urban,1000,50,homogeneous,6,Full search every slot,A2G (planner model),0.2104949633743795,0.80448
+urban,1000,50,homogeneous,6,Full search every slot,A2G + shadowing,0.19368000000000005,0.80632
+urban,1000,50,homogeneous,6,Full search every slot,ITU-R P.1411,0.21584861001163888,0.78928
+urban,1000,50,homogeneous,6,VTOPA rule,A2G (planner model),0.1640286148015245,0.84688
+urban,1000,50,homogeneous,6,VTOPA rule,A2G + shadowing,0.14776,0.85224
+urban,1000,50,homogeneous,6,VTOPA rule,ITU-R P.1411,0.16661235895466314,0.83336
+urban,1000,50,homogeneous,6,Traffic centroid,A2G (planner model),0.11782035830931674,0.88216
+urban,1000,50,homogeneous,6,Traffic centroid,A2G + shadowing,0.10184,0.89816
+urban,1000,50,homogeneous,6,Traffic centroid,ITU-R P.1411,0.12,0.88
+urban,1000,50,homogeneous,6,Fixed rooftop AP,A2G (planner model),0.020399999999999998,0.9796
+urban,1000,50,homogeneous,6,Fixed rooftop AP,A2G + shadowing,0.01776,0.98224
+urban,1000,50,homogeneous,6,Fixed rooftop AP,ITU-R P.1411,0.01888,0.98112
+urban,1000,50,homogeneous,7,TAPRA,A2G (planner model),0.20672346753920318,0.79848
+urban,1000,50,homogeneous,7,TAPRA,A2G + shadowing,0.1825081467201756,0.81952
+urban,1000,50,homogeneous,7,TAPRA,ITU-R P.1411,0.21535176631559153,0.7904
+urban,1000,50,homogeneous,7,Full search every slot,A2G (planner model),0.21457637949055056,0.80104
+urban,1000,50,homogeneous,7,Full search every slot,A2G + shadowing,0.1910163664232857,0.80896
+urban,1000,50,homogeneous,7,Full search every slot,ITU-R P.1411,0.22164586526635247,0.784
+urban,1000,50,homogeneous,7,VTOPA rule,A2G (planner model),0.10176687310493404,0.89912
+urban,1000,50,homogeneous,7,VTOPA rule,A2G + shadowing,0.08856,0.91144
+urban,1000,50,homogeneous,7,VTOPA rule,ITU-R P.1411,0.10512,0.89488
+urban,1000,50,homogeneous,7,Traffic centroid,A2G (planner model),0.0804,0.9196
+urban,1000,50,homogeneous,7,Traffic centroid,A2G + shadowing,0.06864,0.93136
+urban,1000,50,homogeneous,7,Traffic centroid,ITU-R P.1411,0.0824,0.9176
+urban,1000,50,homogeneous,7,Fixed rooftop AP,A2G (planner model),0.01904,0.98096
+urban,1000,50,homogeneous,7,Fixed rooftop AP,A2G + shadowing,0.01672,0.98328
+urban,1000,50,homogeneous,7,Fixed rooftop AP,ITU-R P.1411,0.01424,0.98576
+urban,1000,50,homogeneous,8,TAPRA,A2G (planner model),0.25238653718340837,0.76832
+urban,1000,50,homogeneous,8,TAPRA,A2G + shadowing,0.2371767627913128,0.7728
+urban,1000,50,homogeneous,8,TAPRA,ITU-R P.1411,0.26137570430110985,0.74656
+urban,1000,50,homogeneous,8,Full search every slot,A2G (planner model),0.2592807624842261,0.75936
+urban,1000,50,homogeneous,8,Full search every slot,A2G + shadowing,0.24650724387283987,0.76408
+urban,1000,50,homogeneous,8,Full search every slot,ITU-R P.1411,0.2681730410523887,0.74352
+urban,1000,50,homogeneous,8,VTOPA rule,A2G (planner model),0.1610009806349261,0.84576
+urban,1000,50,homogeneous,8,VTOPA rule,A2G + shadowing,0.14912954641045228,0.85176
+urban,1000,50,homogeneous,8,VTOPA rule,ITU-R P.1411,0.16721267787808836,0.83576
+urban,1000,50,homogeneous,8,Traffic centroid,A2G (planner model),0.12504,0.87496
+urban,1000,50,homogeneous,8,Traffic centroid,A2G + shadowing,0.11776000000000002,0.88224
+urban,1000,50,homogeneous,8,Traffic centroid,ITU-R P.1411,0.12992,0.87008
+urban,1000,50,homogeneous,8,Fixed rooftop AP,A2G (planner model),0.045520000000000005,0.95448
+urban,1000,50,homogeneous,8,Fixed rooftop AP,A2G + shadowing,0.0468,0.9532
+urban,1000,50,homogeneous,8,Fixed rooftop AP,ITU-R P.1411,0.04512000000000001,0.95488
+urban,1000,50,homogeneous,9,TAPRA,A2G (planner model),0.24050868350507654,0.76264
+urban,1000,50,homogeneous,9,TAPRA,A2G + shadowing,0.22202884532251807,0.77792
+urban,1000,50,homogeneous,9,TAPRA,ITU-R P.1411,0.24706973906329638,0.75384
+urban,1000,50,homogeneous,9,Full search every slot,A2G (planner model),0.2255543757893301,0.77816
+urban,1000,50,homogeneous,9,Full search every slot,A2G + shadowing,0.20695539200000002,0.79304
+urban,1000,50,homogeneous,9,Full search every slot,ITU-R P.1411,0.23325162870838081,0.76776
+urban,1000,50,homogeneous,9,VTOPA rule,A2G (planner model),0.1293660160993125,0.88448
+urban,1000,50,homogeneous,9,VTOPA rule,A2G + shadowing,0.10136000000000002,0.89864
+urban,1000,50,homogeneous,9,VTOPA rule,ITU-R P.1411,0.1311092581408325,0.8764
+urban,1000,50,homogeneous,9,Traffic centroid,A2G (planner model),0.14067607739996074,0.86224
+urban,1000,50,homogeneous,9,Traffic centroid,A2G + shadowing,0.10792000000000002,0.89208
+urban,1000,50,homogeneous,9,Traffic centroid,ITU-R P.1411,0.14101235995490785,0.85896
+urban,1000,50,homogeneous,9,Fixed rooftop AP,A2G (planner model),0.029920000000000002,0.97008
+urban,1000,50,homogeneous,9,Fixed rooftop AP,A2G + shadowing,0.023440000000000003,0.97656
+urban,1000,50,homogeneous,9,Fixed rooftop AP,ITU-R P.1411,0.02928,0.97072
+urban,1000,50,homogeneous,10,TAPRA,A2G (planner model),0.1903986793289159,0.81552
+urban,1000,50,homogeneous,10,TAPRA,A2G + shadowing,0.16328205498017015,0.8376
+urban,1000,50,homogeneous,10,TAPRA,ITU-R P.1411,0.19469766776665293,0.80784
+urban,1000,50,homogeneous,10,Full search every slot,A2G (planner model),0.19488657381131005,0.82128
+urban,1000,50,homogeneous,10,Full search every slot,A2G + shadowing,0.16956049196348108,0.83128
+urban,1000,50,homogeneous,10,Full search every slot,ITU-R P.1411,0.20021779610855497,0.80064
+urban,1000,50,homogeneous,10,VTOPA rule,A2G (planner model),0.1377435133249265,0.86456
+urban,1000,50,homogeneous,10,VTOPA rule,A2G + shadowing,0.11560000000000001,0.8844
+urban,1000,50,homogeneous,10,VTOPA rule,ITU-R P.1411,0.14208000000000004,0.85792
+urban,1000,50,homogeneous,10,Traffic centroid,A2G (planner model),0.11528000000000001,0.88472
+urban,1000,50,homogeneous,10,Traffic centroid,A2G + shadowing,0.09608000000000001,0.90392
+urban,1000,50,homogeneous,10,Traffic centroid,ITU-R P.1411,0.11744000000000002,0.88256
+urban,1000,50,homogeneous,10,Fixed rooftop AP,A2G (planner model),0.05136,0.94864
+urban,1000,50,homogeneous,10,Fixed rooftop AP,A2G + shadowing,0.04191999999999999,0.95808
+urban,1000,50,homogeneous,10,Fixed rooftop AP,ITU-R P.1411,0.0484,0.9516
+urban,1000,50,heterogeneous,1,TAPRA,A2G (planner model),0.15805208403400106,0.89072
+urban,1000,50,heterogeneous,1,TAPRA,A2G + shadowing,0.1474466205732968,0.90576
+urban,1000,50,heterogeneous,1,TAPRA,ITU-R P.1411,0.1637720798547418,0.86952
+urban,1000,50,heterogeneous,1,Full search every slot,A2G (planner model),0.1589739323042949,0.8996
+urban,1000,50,heterogeneous,1,Full search every slot,A2G + shadowing,0.1431663219698792,0.9276
+urban,1000,50,heterogeneous,1,Full search every slot,ITU-R P.1411,0.16488375150130496,0.87424
+urban,1000,50,heterogeneous,1,VTOPA rule,A2G (planner model),0.09859895249640688,0.94392
+urban,1000,50,heterogeneous,1,VTOPA rule,A2G + shadowing,0.09381016828919558,0.92048
+urban,1000,50,heterogeneous,1,VTOPA rule,ITU-R P.1411,0.10283153012395976,0.92712
+urban,1000,50,heterogeneous,1,Traffic centroid,A2G (planner model),0.10966250802421176,0.924
+urban,1000,50,heterogeneous,1,Traffic centroid,A2G + shadowing,0.10084576297594182,0.9016
+urban,1000,50,heterogeneous,1,Traffic centroid,ITU-R P.1411,0.11357623287411098,0.90632
+urban,1000,50,heterogeneous,1,Fixed rooftop AP,A2G (planner model),0.04092994363058459,0.95568
+urban,1000,50,heterogeneous,1,Fixed rooftop AP,A2G + shadowing,0.03479142341686057,0.96048
+urban,1000,50,heterogeneous,1,Fixed rooftop AP,ITU-R P.1411,0.04117421843974489,0.95472
+urban,1000,50,heterogeneous,2,TAPRA,A2G (planner model),0.16692531236131372,0.87432
+urban,1000,50,heterogeneous,2,TAPRA,A2G + shadowing,0.15646379308498196,0.90352
+urban,1000,50,heterogeneous,2,TAPRA,ITU-R P.1411,0.17029619934416348,0.86696
+urban,1000,50,heterogeneous,2,Full search every slot,A2G (planner model),0.16567530663341173,0.88504
+urban,1000,50,heterogeneous,2,Full search every slot,A2G + shadowing,0.15661172223830247,0.90416
+urban,1000,50,heterogeneous,2,Full search every slot,ITU-R P.1411,0.16995590077576314,0.87088
+urban,1000,50,heterogeneous,2,VTOPA rule,A2G (planner model),0.09389077414008212,0.9404
+urban,1000,50,heterogeneous,2,VTOPA rule,A2G + shadowing,0.0869403766549917,0.92936
+urban,1000,50,heterogeneous,2,VTOPA rule,ITU-R P.1411,0.09678188724264214,0.93
+urban,1000,50,heterogeneous,2,Traffic centroid,A2G (planner model),0.09099870266164334,0.94648
+urban,1000,50,heterogeneous,2,Traffic centroid,A2G + shadowing,0.08316356343322273,0.93008
+urban,1000,50,heterogeneous,2,Traffic centroid,ITU-R P.1411,0.0935670105645351,0.93488
+urban,1000,50,heterogeneous,2,Fixed rooftop AP,A2G (planner model),0.03386466165413534,0.96968
+urban,1000,50,heterogeneous,2,Fixed rooftop AP,A2G + shadowing,0.033533834586466166,0.96984
+urban,1000,50,heterogeneous,2,Fixed rooftop AP,ITU-R P.1411,0.03392481203007519,0.96976
+urban,1000,50,heterogeneous,3,TAPRA,A2G (planner model),0.1651837271838331,0.87168
+urban,1000,50,heterogeneous,3,TAPRA,A2G + shadowing,0.15558132021490337,0.90792
+urban,1000,50,heterogeneous,3,TAPRA,ITU-R P.1411,0.17082595964554384,0.8692
+urban,1000,50,heterogeneous,3,Full search every slot,A2G (planner model),0.17134009681239787,0.87504
+urban,1000,50,heterogeneous,3,Full search every slot,A2G + shadowing,0.1605888491825952,0.90768
+urban,1000,50,heterogeneous,3,Full search every slot,ITU-R P.1411,0.17675801742433486,0.86448
+urban,1000,50,heterogeneous,3,VTOPA rule,A2G (planner model),0.10439901291967031,0.93272
+urban,1000,50,heterogeneous,3,VTOPA rule,A2G + shadowing,0.10040841745324514,0.92216
+urban,1000,50,heterogeneous,3,VTOPA rule,ITU-R P.1411,0.10994595132320999,0.9172
+urban,1000,50,heterogeneous,3,Traffic centroid,A2G (planner model),0.09876991967181388,0.91712
+urban,1000,50,heterogeneous,3,Traffic centroid,A2G + shadowing,0.09538124681836296,0.9192
+urban,1000,50,heterogeneous,3,Traffic centroid,ITU-R P.1411,0.10218661080032652,0.91456
+urban,1000,50,heterogeneous,3,Fixed rooftop AP,A2G (planner model),0.032775193798449606,0.96944
+urban,1000,50,heterogeneous,3,Fixed rooftop AP,A2G + shadowing,0.035131782945736434,0.96664
+urban,1000,50,heterogeneous,3,Fixed rooftop AP,ITU-R P.1411,0.03317829457364341,0.96904
+urban,1000,50,heterogeneous,4,TAPRA,A2G (planner model),0.14431528847949568,0.86464
+urban,1000,50,heterogeneous,4,TAPRA,A2G + shadowing,0.13612879853665513,0.88312
+urban,1000,50,heterogeneous,4,TAPRA,ITU-R P.1411,0.14894675028526938,0.8448
+urban,1000,50,heterogeneous,4,Full search every slot,A2G (planner model),0.14862154249487322,0.85096
+urban,1000,50,heterogeneous,4,Full search every slot,A2G + shadowing,0.13877793814524642,0.89328
+urban,1000,50,heterogeneous,4,Full search every slot,ITU-R P.1411,0.15039152891439297,0.85048
+urban,1000,50,heterogeneous,4,VTOPA rule,A2G (planner model),0.10549436448820101,0.92992
+urban,1000,50,heterogeneous,4,VTOPA rule,A2G + shadowing,0.10438435047219785,0.8972
+urban,1000,50,heterogeneous,4,VTOPA rule,ITU-R P.1411,0.11203813188892019,0.91384
+urban,1000,50,heterogeneous,4,Traffic centroid,A2G (planner model),0.10356687156679867,0.93752
+urban,1000,50,heterogeneous,4,Traffic centroid,A2G + shadowing,0.09581277193769414,0.9132
+urban,1000,50,heterogeneous,4,Traffic centroid,ITU-R P.1411,0.10761498786208312,0.93264
+urban,1000,50,heterogeneous,4,Fixed rooftop AP,A2G (planner model),0.044713178294573636,0.95112
+urban,1000,50,heterogeneous,4,Fixed rooftop AP,A2G + shadowing,0.04613953488372093,0.95
+urban,1000,50,heterogeneous,4,Fixed rooftop AP,ITU-R P.1411,0.045310789223350696,0.95272
+urban,1000,50,heterogeneous,5,TAPRA,A2G (planner model),0.15471123633577497,0.89384
+urban,1000,50,heterogeneous,5,TAPRA,A2G + shadowing,0.14420460718315442,0.914
+urban,1000,50,heterogeneous,5,TAPRA,ITU-R P.1411,0.1597429748455263,0.8788
+urban,1000,50,heterogeneous,5,Full search every slot,A2G (planner model),0.1533355258157758,0.89904
+urban,1000,50,heterogeneous,5,Full search every slot,A2G + shadowing,0.14257602682609327,0.92184
+urban,1000,50,heterogeneous,5,Full search every slot,ITU-R P.1411,0.15882867411857474,0.89728
+urban,1000,50,heterogeneous,5,VTOPA rule,A2G (planner model),0.128421862275294,0.91912
+urban,1000,50,heterogeneous,5,VTOPA rule,A2G + shadowing,0.11770052366830909,0.92912
+urban,1000,50,heterogeneous,5,VTOPA rule,ITU-R P.1411,0.1319031185966029,0.90664
+urban,1000,50,heterogeneous,5,Traffic centroid,A2G (planner model),0.12757272624743152,0.912
+urban,1000,50,heterogeneous,5,Traffic centroid,A2G + shadowing,0.11778198331717138,0.91944
+urban,1000,50,heterogeneous,5,Traffic centroid,ITU-R P.1411,0.13142904406088365,0.90136
+urban,1000,50,heterogeneous,5,Fixed rooftop AP,A2G (planner model),0.038089552238805974,0.96336
+urban,1000,50,heterogeneous,5,Fixed rooftop AP,A2G + shadowing,0.03808949667290635,0.96368
+urban,1000,50,heterogeneous,5,Fixed rooftop AP,ITU-R P.1411,0.03629850746268657,0.96456
+urban,1000,50,heterogeneous,6,TAPRA,A2G (planner model),0.14878308667517623,0.8752
+urban,1000,50,heterogeneous,6,TAPRA,A2G + shadowing,0.1392088353036723,0.90528
+urban,1000,50,heterogeneous,6,TAPRA,ITU-R P.1411,0.1515544576268088,0.87776
+urban,1000,50,heterogeneous,6,Full search every slot,A2G (planner model),0.15423697066465325,0.87584
+urban,1000,50,heterogeneous,6,Full search every slot,A2G + shadowing,0.14399754462680137,0.91136
+urban,1000,50,heterogeneous,6,Full search every slot,ITU-R P.1411,0.15750052300382703,0.8692
+urban,1000,50,heterogeneous,6,VTOPA rule,A2G (planner model),0.09556648250624641,0.93008
+urban,1000,50,heterogeneous,6,VTOPA rule,A2G + shadowing,0.09428555779564528,0.92184
+urban,1000,50,heterogeneous,6,VTOPA rule,ITU-R P.1411,0.10031716035636962,0.92408
+urban,1000,50,heterogeneous,6,Traffic centroid,A2G (planner model),0.10640389861690283,0.934
+urban,1000,50,heterogeneous,6,Traffic centroid,A2G + shadowing,0.09863260096885672,0.92024
+urban,1000,50,heterogeneous,6,Traffic centroid,ITU-R P.1411,0.1109382079135106,0.91424
+urban,1000,50,heterogeneous,6,Fixed rooftop AP,A2G (planner model),0.04130523887272692,0.96448
+urban,1000,50,heterogeneous,6,Fixed rooftop AP,A2G + shadowing,0.03996583798468669,0.9656
+urban,1000,50,heterogeneous,6,Fixed rooftop AP,ITU-R P.1411,0.03806153846153846,0.96744
+urban,1000,50,heterogeneous,7,TAPRA,A2G (planner model),0.15780138821944148,0.87664
+urban,1000,50,heterogeneous,7,TAPRA,A2G + shadowing,0.14777377700397187,0.89648
+urban,1000,50,heterogeneous,7,TAPRA,ITU-R P.1411,0.16096670138579044,0.88056
+urban,1000,50,heterogeneous,7,Full search every slot,A2G (planner model),0.16474712034173872,0.88424
+urban,1000,50,heterogeneous,7,Full search every slot,A2G + shadowing,0.15044848922174672,0.92096
+urban,1000,50,heterogeneous,7,Full search every slot,ITU-R P.1411,0.16934745302716817,0.88848
+urban,1000,50,heterogeneous,7,VTOPA rule,A2G (planner model),0.0912586148507694,0.93576
+urban,1000,50,heterogeneous,7,VTOPA rule,A2G + shadowing,0.08509980163100717,0.92496
+urban,1000,50,heterogeneous,7,VTOPA rule,ITU-R P.1411,0.09332246735788581,0.93272
+urban,1000,50,heterogeneous,7,Traffic centroid,A2G (planner model),0.08609266847680132,0.92552
+urban,1000,50,heterogeneous,7,Traffic centroid,A2G + shadowing,0.07527109322337196,0.92552
+urban,1000,50,heterogeneous,7,Traffic centroid,ITU-R P.1411,0.08725504808071456,0.91872
+urban,1000,50,heterogeneous,7,Fixed rooftop AP,A2G (planner model),0.02305343535261539,0.98016
+urban,1000,50,heterogeneous,7,Fixed rooftop AP,A2G + shadowing,0.017056,0.98416
+urban,1000,50,heterogeneous,7,Fixed rooftop AP,ITU-R P.1411,0.019328,0.982
+urban,1000,50,heterogeneous,8,TAPRA,A2G (planner model),0.1809170260124493,0.84576
+urban,1000,50,heterogeneous,8,TAPRA,A2G + shadowing,0.16924514758618256,0.89736
+urban,1000,50,heterogeneous,8,TAPRA,ITU-R P.1411,0.18550815082840094,0.84112
+urban,1000,50,heterogeneous,8,Full search every slot,A2G (planner model),0.1836202872619918,0.83744
+urban,1000,50,heterogeneous,8,Full search every slot,A2G + shadowing,0.17272489567003949,0.89936
+urban,1000,50,heterogeneous,8,Full search every slot,ITU-R P.1411,0.18692266336476518,0.83632
+urban,1000,50,heterogeneous,8,VTOPA rule,A2G (planner model),0.10972425684510077,0.92096
+urban,1000,50,heterogeneous,8,VTOPA rule,A2G + shadowing,0.10182596812252882,0.92912
+urban,1000,50,heterogeneous,8,VTOPA rule,ITU-R P.1411,0.11443891009088446,0.90208
+urban,1000,50,heterogeneous,8,Traffic centroid,A2G (planner model),0.11114652335935307,0.92216
+urban,1000,50,heterogeneous,8,Traffic centroid,A2G + shadowing,0.10233439612434397,0.9136
+urban,1000,50,heterogeneous,8,Traffic centroid,ITU-R P.1411,0.11493836137374773,0.91192
+urban,1000,50,heterogeneous,8,Fixed rooftop AP,A2G (planner model),0.05040463509538842,0.94904
+urban,1000,50,heterogeneous,8,Fixed rooftop AP,A2G + shadowing,0.04678941045499998,0.94992
+urban,1000,50,heterogeneous,8,Fixed rooftop AP,ITU-R P.1411,0.04983988950774426,0.9496
+urban,1000,50,heterogeneous,9,TAPRA,A2G (planner model),0.16500514180205822,0.86
+urban,1000,50,heterogeneous,9,TAPRA,A2G + shadowing,0.15179750045368065,0.90608
+urban,1000,50,heterogeneous,9,TAPRA,ITU-R P.1411,0.16972566928021612,0.84136
+urban,1000,50,heterogeneous,9,Full search every slot,A2G (planner model),0.1649645688821121,0.85496
+urban,1000,50,heterogeneous,9,Full search every slot,A2G + shadowing,0.15291664852487918,0.8944
+urban,1000,50,heterogeneous,9,Full search every slot,ITU-R P.1411,0.170053515883025,0.8468
+urban,1000,50,heterogeneous,9,VTOPA rule,A2G (planner model),0.12296915650449083,0.90648
+urban,1000,50,heterogeneous,9,VTOPA rule,A2G + shadowing,0.11821740551912836,0.90368
+urban,1000,50,heterogeneous,9,VTOPA rule,ITU-R P.1411,0.12982502855781347,0.88512
+urban,1000,50,heterogeneous,9,Traffic centroid,A2G (planner model),0.10879778902291756,0.92096
+urban,1000,50,heterogeneous,9,Traffic centroid,A2G + shadowing,0.10542230034218682,0.89816
+urban,1000,50,heterogeneous,9,Traffic centroid,ITU-R P.1411,0.11349614985380566,0.9148
+urban,1000,50,heterogeneous,9,Fixed rooftop AP,A2G (planner model),0.048946846899920765,0.94664
+urban,1000,50,heterogeneous,9,Fixed rooftop AP,A2G + shadowing,0.04559813908159323,0.9504
+urban,1000,50,heterogeneous,9,Fixed rooftop AP,ITU-R P.1411,0.04878483846584511,0.9468
+urban,1000,50,heterogeneous,10,TAPRA,A2G (planner model),0.1509070403587324,0.87784
+urban,1000,50,heterogeneous,10,TAPRA,A2G + shadowing,0.1420827851601229,0.88944
+urban,1000,50,heterogeneous,10,TAPRA,ITU-R P.1411,0.15490006580396845,0.86272
+urban,1000,50,heterogeneous,10,Full search every slot,A2G (planner model),0.1474985244223827,0.87416
+urban,1000,50,heterogeneous,10,Full search every slot,A2G + shadowing,0.13947254803243303,0.89072
+urban,1000,50,heterogeneous,10,Full search every slot,ITU-R P.1411,0.15087576877930206,0.86944
+urban,1000,50,heterogeneous,10,VTOPA rule,A2G (planner model),0.094298744923331,0.92512
+urban,1000,50,heterogeneous,10,VTOPA rule,A2G + shadowing,0.08954114888011987,0.9152
+urban,1000,50,heterogeneous,10,VTOPA rule,ITU-R P.1411,0.09877985737967274,0.90976
+urban,1000,50,heterogeneous,10,Traffic centroid,A2G (planner model),0.08330977011928557,0.92072
+urban,1000,50,heterogeneous,10,Traffic centroid,A2G + shadowing,0.07842729018730284,0.91864
+urban,1000,50,heterogeneous,10,Traffic centroid,ITU-R P.1411,0.086471852255344,0.9116
+suburban,500,20,homogeneous,1,TAPRA,A2G (planner model),0.791302230685384,0.2168
+suburban,500,20,homogeneous,1,TAPRA,A2G + shadowing,0.7660234318202963,0.2728
+suburban,500,20,homogeneous,1,TAPRA,ITU-R P.1411,0.7985229272828428,0.2134
+urban,1000,50,heterogeneous,10,Fixed rooftop AP,A2G (planner model),0.04511093634371739,0.95512
+urban,1000,50,heterogeneous,10,Fixed rooftop AP,A2G + shadowing,0.04228571428571428,0.95768
+urban,1000,50,heterogeneous,10,Fixed rooftop AP,ITU-R P.1411,0.044706405517997594,0.95664
+suburban,500,20,homogeneous,1,Full search every slot,A2G (planner model),0.8283401686805238,0.1906
+suburban,500,20,homogeneous,1,Full search every slot,A2G + shadowing,0.8030395829959059,0.2678
+suburban,500,20,homogeneous,1,Full search every slot,ITU-R P.1411,0.8311578081631062,0.1918
+suburban,500,20,homogeneous,1,VTOPA rule,A2G (planner model),0.7643225294402448,0.2616
+suburban,500,20,homogeneous,1,VTOPA rule,A2G + shadowing,0.7498740664423412,0.29
+suburban,500,20,homogeneous,1,VTOPA rule,ITU-R P.1411,0.7702799287797867,0.2676
+suburban,500,20,homogeneous,1,Traffic centroid,A2G (planner model),0.6285753599999999,0.3712
+suburban,500,20,homogeneous,1,Traffic centroid,A2G + shadowing,0.6253902788948041,0.3832
+suburban,500,20,homogeneous,1,Traffic centroid,ITU-R P.1411,0.6379638400000001,0.3618
+suburban,500,20,homogeneous,1,Fixed rooftop AP,A2G (planner model),0.391,0.609
+suburban,500,20,homogeneous,1,Fixed rooftop AP,A2G + shadowing,0.38280000000000003,0.6172
+suburban,500,20,homogeneous,1,Fixed rooftop AP,ITU-R P.1411,0.3948,0.6052
+suburban,500,20,homogeneous,2,TAPRA,A2G (planner model),0.8037031101903601,0.2208
+suburban,500,20,homogeneous,2,TAPRA,A2G + shadowing,0.771066695343469,0.3112
+suburban,500,20,homogeneous,2,TAPRA,ITU-R P.1411,0.8113138469965416,0.218
+suburban,500,20,homogeneous,2,Full search every slot,A2G (planner model),0.8157421643171613,0.238
+suburban,500,20,homogeneous,2,Full search every slot,A2G + shadowing,0.7814449209034992,0.3126
+suburban,500,20,homogeneous,2,Full search every slot,ITU-R P.1411,0.8207180128532501,0.2274
+suburban,500,20,homogeneous,2,VTOPA rule,A2G (planner model),0.7442202786102228,0.2948
+suburban,500,20,homogeneous,2,VTOPA rule,A2G + shadowing,0.718838548235364,0.3038
+suburban,500,20,homogeneous,2,VTOPA rule,ITU-R P.1411,0.7485086608411614,0.3028
+suburban,500,20,homogeneous,2,Fixed rooftop AP,A2G (planner model),0.51276544,0.4872
+suburban,500,20,homogeneous,2,Fixed rooftop AP,A2G + shadowing,0.5050561538472079,0.4948
+suburban,500,20,homogeneous,2,Fixed rooftop AP,ITU-R P.1411,0.51416544,0.4858
+suburban,500,20,homogeneous,2,Traffic centroid,A2G (planner model),0.65607152,0.3434
+suburban,500,20,homogeneous,2,Traffic centroid,A2G + shadowing,0.6491079910954805,0.3504
+suburban,500,20,homogeneous,2,Traffic centroid,ITU-R P.1411,0.6603635200000001,0.339
+suburban,500,20,homogeneous,3,TAPRA,A2G (planner model),0.8166995863934026,0.1952
+suburban,500,20,homogeneous,3,TAPRA,A2G + shadowing,0.79578116780155,0.282
+suburban,500,20,homogeneous,3,TAPRA,ITU-R P.1411,0.8223845888062208,0.2108
+suburban,500,20,homogeneous,3,Full search every slot,A2G (planner model),0.8276560189045659,0.2162
+suburban,500,20,homogeneous,3,Full search every slot,A2G + shadowing,0.8003025926791308,0.3142
+suburban,500,20,homogeneous,3,Full search every slot,ITU-R P.1411,0.8368006331293882,0.1982
+suburban,500,20,homogeneous,3,VTOPA rule,A2G (planner model),0.7883991015024986,0.2236
+suburban,500,20,homogeneous,3,VTOPA rule,A2G + shadowing,0.7781404622768033,0.2704
+suburban,500,20,homogeneous,3,VTOPA rule,ITU-R P.1411,0.7957766626557533,0.2262
+suburban,500,20,homogeneous,3,Traffic centroid,A2G (planner model),0.6804006400000001,0.3186
+suburban,500,20,homogeneous,3,Traffic centroid,A2G + shadowing,0.6833508202507068,0.3242
+suburban,500,20,homogeneous,3,Traffic centroid,ITU-R P.1411,0.68731424,0.3116
+suburban,500,20,homogeneous,3,Fixed rooftop AP,A2G (planner model),0.42840000000000006,0.5716
+suburban,500,20,homogeneous,3,Fixed rooftop AP,A2G + shadowing,0.43900000000000006,0.561
+suburban,500,20,homogeneous,3,Fixed rooftop AP,ITU-R P.1411,0.43060000000000004,0.5694
+suburban,500,20,homogeneous,4,TAPRA,A2G (planner model),0.8141258276242753,0.2142
+suburban,500,20,homogeneous,4,TAPRA,A2G + shadowing,0.7760902412590235,0.3492
+suburban,500,20,homogeneous,4,TAPRA,ITU-R P.1411,0.818782352173662,0.2182
+suburban,500,20,homogeneous,4,Full search every slot,A2G (planner model),0.8172775225672211,0.198
+suburban,500,20,homogeneous,4,Full search every slot,A2G + shadowing,0.7809718430252838,0.3402
+suburban,500,20,homogeneous,4,Full search every slot,ITU-R P.1411,0.8249433036426824,0.2206
+suburban,500,20,homogeneous,4,VTOPA rule,A2G (planner model),0.7628174918121413,0.2942
+suburban,500,20,homogeneous,4,VTOPA rule,A2G + shadowing,0.7245108444150549,0.3566
+suburban,500,20,homogeneous,4,VTOPA rule,ITU-R P.1411,0.768137174828147,0.299
+suburban,500,20,homogeneous,4,Traffic centroid,A2G (planner model),0.6439134400000001,0.3558
+suburban,500,20,homogeneous,4,Traffic centroid,A2G + shadowing,0.6261077371936824,0.3906
+suburban,500,20,homogeneous,4,Traffic centroid,ITU-R P.1411,0.6482889600000001,0.3514
+suburban,500,20,homogeneous,4,Fixed rooftop AP,A2G (planner model),0.38939999999999997,0.6106
+suburban,500,20,homogeneous,4,Fixed rooftop AP,A2G + shadowing,0.38060000000000005,0.6194
+suburban,500,20,homogeneous,4,Fixed rooftop AP,ITU-R P.1411,0.38959999999999995,0.6104
+suburban,500,20,homogeneous,5,TAPRA,A2G (planner model),0.844118678198837,0.1554
+suburban,500,20,homogeneous,5,TAPRA,A2G + shadowing,0.8268991488136831,0.1978
+suburban,500,20,homogeneous,5,TAPRA,ITU-R P.1411,0.8535575678505202,0.1614
+suburban,500,20,homogeneous,5,Full search every slot,A2G (planner model),0.8496252425271877,0.1424
+suburban,500,20,homogeneous,5,Full search every slot,A2G + shadowing,0.8348020401294819,0.1916
+suburban,500,20,homogeneous,5,Full search every slot,ITU-R P.1411,0.8595093574373758,0.1446
+suburban,500,20,homogeneous,5,VTOPA rule,A2G (planner model),0.7866456000000001,0.2092
+suburban,500,20,homogeneous,5,VTOPA rule,A2G + shadowing,0.7826636206535263,0.2238
+suburban,500,20,homogeneous,5,VTOPA rule,ITU-R P.1411,0.8014857134459809,0.1936
+suburban,500,20,homogeneous,5,Traffic centroid,A2G (planner model),0.7137984,0.2842
+suburban,500,20,homogeneous,5,Traffic centroid,A2G + shadowing,0.7141477882982785,0.29
+suburban,500,20,homogeneous,5,Traffic centroid,ITU-R P.1411,0.72358672,0.2742
+suburban,500,20,homogeneous,5,Fixed rooftop AP,A2G (planner model),0.48160000000000003,0.5184
+suburban,500,20,homogeneous,5,Fixed rooftop AP,A2G + shadowing,0.48418848000000003,0.5158
+suburban,500,20,homogeneous,5,Fixed rooftop AP,ITU-R P.1411,0.48300000000000004,0.517
+suburban,500,20,homogeneous,6,TAPRA,A2G (planner model),0.8632084546337401,0.1524
+suburban,500,20,homogeneous,6,TAPRA,A2G + shadowing,0.8444828250425502,0.2368
+suburban,500,20,homogeneous,6,TAPRA,ITU-R P.1411,0.8733774621209668,0.1444
+suburban,500,20,homogeneous,6,Full search every slot,A2G (planner model),0.8589160764989293,0.1548
+suburban,500,20,homogeneous,6,Full search every slot,A2G + shadowing,0.8365179374962334,0.2242
+suburban,500,20,homogeneous,6,Full search every slot,ITU-R P.1411,0.8664801233061326,0.155
+suburban,500,20,homogeneous,6,VTOPA rule,A2G (planner model),0.8010380305988487,0.218
+suburban,500,20,homogeneous,6,VTOPA rule,A2G + shadowing,0.7891063324694203,0.2322
+suburban,500,20,homogeneous,6,VTOPA rule,ITU-R P.1411,0.8100376549162672,0.214
+suburban,500,20,homogeneous,6,Traffic centroid,A2G (planner model),0.7424323506297128,0.2556
+suburban,500,20,homogeneous,6,Traffic centroid,A2G + shadowing,0.7366896459979216,0.2738
+suburban,500,20,homogeneous,6,Traffic centroid,ITU-R P.1411,0.7495299835166264,0.252
+suburban,500,20,homogeneous,6,Fixed rooftop AP,A2G (planner model),0.491,0.509
+suburban,500,20,homogeneous,6,Fixed rooftop AP,A2G + shadowing,0.48280000000000006,0.5172
+suburban,500,20,homogeneous,6,Fixed rooftop AP,ITU-R P.1411,0.49160000000000004,0.5084
+suburban,500,20,homogeneous,7,TAPRA,A2G (planner model),0.7777591939310012,0.2318
+suburban,500,20,homogeneous,7,TAPRA,A2G + shadowing,0.7534994736929795,0.2852
+suburban,500,20,homogeneous,7,TAPRA,ITU-R P.1411,0.7842972283675345,0.2336
+suburban,500,20,homogeneous,7,Full search every slot,A2G (planner model),0.7906381122205737,0.2122
+suburban,500,20,homogeneous,7,Full search every slot,A2G + shadowing,0.7694087434616005,0.2834
+suburban,500,20,homogeneous,7,Full search every slot,ITU-R P.1411,0.7970421000996203,0.222
+suburban,500,20,homogeneous,7,Traffic centroid,A2G (planner model),0.61168336,0.3882
+suburban,500,20,homogeneous,7,Traffic centroid,A2G + shadowing,0.6076963200000001,0.3922
+suburban,500,20,homogeneous,7,Traffic centroid,ITU-R P.1411,0.6190718399999999,0.3808
+suburban,500,20,homogeneous,7,VTOPA rule,A2G (planner model),0.744301497604853,0.2568
+suburban,500,20,homogeneous,7,VTOPA rule,A2G + shadowing,0.7335955682046779,0.2702
+suburban,500,20,homogeneous,7,VTOPA rule,ITU-R P.1411,0.7518591404219735,0.249
+suburban,500,20,homogeneous,8,TAPRA,A2G (planner model),0.8247165773860932,0.1826
+suburban,500,20,homogeneous,8,TAPRA,A2G + shadowing,0.7909238850441986,0.3236
+suburban,500,20,homogeneous,8,TAPRA,ITU-R P.1411,0.8250449057262172,0.1748
+suburban,500,20,homogeneous,7,Fixed rooftop AP,A2G (planner model),0.4176,0.5824
+suburban,500,20,homogeneous,7,Fixed rooftop AP,A2G + shadowing,0.42119999999999996,0.5788
+suburban,500,20,homogeneous,7,Fixed rooftop AP,ITU-R P.1411,0.4214,0.5786
+suburban,500,20,homogeneous,8,Full search every slot,A2G (planner model),0.8506805198657937,0.1696
+suburban,500,20,homogeneous,8,Full search every slot,A2G + shadowing,0.8167064884502746,0.3108
+suburban,500,20,homogeneous,8,Full search every slot,ITU-R P.1411,0.8554679198380062,0.1818
+suburban,500,20,homogeneous,8,VTOPA rule,A2G (planner model),0.7916042564012681,0.208
+suburban,500,20,homogeneous,8,VTOPA rule,A2G + shadowing,0.7685079996293058,0.2464
+suburban,500,20,homogeneous,8,VTOPA rule,ITU-R P.1411,0.805697944613688,0.2062
+suburban,500,20,homogeneous,8,Fixed rooftop AP,A2G (planner model),0.48419999999999996,0.5158
+suburban,500,20,homogeneous,8,Fixed rooftop AP,A2G + shadowing,0.47759999999999997,0.5224
+suburban,500,20,homogeneous,8,Fixed rooftop AP,ITU-R P.1411,0.4858,0.5142
+suburban,500,20,homogeneous,8,Traffic centroid,A2G (planner model),0.694812,0.304
+suburban,500,20,homogeneous,8,Traffic centroid,A2G + shadowing,0.6821812263265941,0.3204
+suburban,500,20,homogeneous,8,Traffic centroid,ITU-R P.1411,0.6981198399999999,0.3006
+suburban,500,20,homogeneous,9,TAPRA,A2G (planner model),0.8246138280641253,0.192
+suburban,500,20,homogeneous,9,TAPRA,A2G + shadowing,0.7969602489384757,0.2522
+suburban,500,20,homogeneous,9,TAPRA,ITU-R P.1411,0.8295468161453443,0.2342
+suburban,500,20,homogeneous,9,Full search every slot,A2G (planner model),0.8461788813286396,0.1674
+suburban,500,20,homogeneous,9,Full search every slot,A2G + shadowing,0.8241531124705272,0.2414
+suburban,500,20,homogeneous,9,Full search every slot,ITU-R P.1411,0.8527139314991807,0.1594
+suburban,500,20,homogeneous,9,VTOPA rule,A2G (planner model),0.7969268922117426,0.2118
+suburban,500,20,homogeneous,9,VTOPA rule,A2G + shadowing,0.7866700879595842,0.2526
+suburban,500,20,homogeneous,9,VTOPA rule,ITU-R P.1411,0.8038078285263383,0.2086
+suburban,500,20,homogeneous,9,Traffic centroid,A2G (planner model),0.7128233600000001,0.2858
+suburban,500,20,homogeneous,9,Traffic centroid,A2G + shadowing,0.704637445923353,0.3114
+suburban,500,20,homogeneous,9,Traffic centroid,ITU-R P.1411,0.7204937600000001,0.278
+suburban,500,20,homogeneous,9,Fixed rooftop AP,A2G (planner model),0.4988,0.5012
+suburban,500,20,homogeneous,9,Fixed rooftop AP,A2G + shadowing,0.48740000000000006,0.5126
+suburban,500,20,homogeneous,9,Fixed rooftop AP,ITU-R P.1411,0.4994,0.5006
+suburban,500,20,homogeneous,10,TAPRA,A2G (planner model),0.8131014571888818,0.1934
+suburban,500,20,homogeneous,10,TAPRA,A2G + shadowing,0.7957072729634196,0.2484
+suburban,500,20,homogeneous,10,TAPRA,ITU-R P.1411,0.817156771323795,0.199
+suburban,500,20,homogeneous,10,Full search every slot,A2G (planner model),0.8252152314693064,0.1872
+suburban,500,20,homogeneous,10,Full search every slot,A2G + shadowing,0.8060987917001905,0.2554
+suburban,500,20,homogeneous,10,Full search every slot,ITU-R P.1411,0.8310413745773672,0.1758
+suburban,500,20,homogeneous,10,VTOPA rule,A2G (planner model),0.7577096753238988,0.2504
+suburban,500,20,homogeneous,10,VTOPA rule,A2G + shadowing,0.7515302679408855,0.2896
+suburban,500,20,homogeneous,10,VTOPA rule,ITU-R P.1411,0.7635844757080635,0.2504
+suburban,500,20,homogeneous,10,Traffic centroid,A2G (planner model),0.6870539200000001,0.312
+suburban,500,20,homogeneous,10,Traffic centroid,A2G + shadowing,0.6914309248298559,0.3172
+suburban,500,20,homogeneous,10,Traffic centroid,ITU-R P.1411,0.6892308800000001,0.3098
+suburban,500,20,homogeneous,10,Fixed rooftop AP,A2G (planner model),0.44320000000000004,0.5568
+suburban,500,20,homogeneous,10,Fixed rooftop AP,A2G + shadowing,0.4488000000000001,0.5512
+suburban,500,20,homogeneous,10,Fixed rooftop AP,ITU-R P.1411,0.44380000000000003,0.5562
+suburban,500,20,heterogeneous,1,TAPRA,A2G (planner model),0.520357469616055,0.5924
+suburban,500,20,heterogeneous,1,TAPRA,A2G + shadowing,0.4813746993970575,0.7242
+suburban,500,20,heterogeneous,1,TAPRA,ITU-R P.1411,0.505811379513339,0.6906
+suburban,500,20,heterogeneous,1,Full search every slot,A2G (planner model),0.5363196829384164,0.5578
+suburban,500,20,heterogeneous,1,Full search every slot,A2G + shadowing,0.4875339116772685,0.7172
+suburban,500,20,heterogeneous,1,Full search every slot,ITU-R P.1411,0.5095779638847735,0.729
+suburban,500,20,heterogeneous,1,VTOPA rule,A2G (planner model),0.48201030241707893,0.6302
+suburban,500,20,heterogeneous,1,VTOPA rule,A2G + shadowing,0.44883477909155084,0.7688
+suburban,500,20,heterogeneous,1,VTOPA rule,ITU-R P.1411,0.4854714131801787,0.6062
+suburban,500,20,heterogeneous,1,Traffic centroid,A2G (planner model),0.48693524028028656,0.691
+suburban,500,20,heterogeneous,1,Traffic centroid,A2G + shadowing,0.44026824849288637,0.8158
+suburban,500,20,heterogeneous,1,Traffic centroid,ITU-R P.1411,0.48566975151849057,0.6852
+suburban,500,20,heterogeneous,1,Fixed rooftop AP,A2G (planner model),0.40516153863087295,0.6402
+suburban,500,20,heterogeneous,1,Fixed rooftop AP,A2G + shadowing,0.37733946118475603,0.7266
+suburban,500,20,heterogeneous,1,Fixed rooftop AP,ITU-R P.1411,0.38867350404986384,0.7198
+suburban,500,20,heterogeneous,2,TAPRA,A2G (planner model),0.467474496186734,0.6244
+suburban,500,20,heterogeneous,2,TAPRA,A2G + shadowing,0.4274989329529487,0.7548
+suburban,500,20,heterogeneous,2,TAPRA,ITU-R P.1411,0.45574006442912357,0.7076
+suburban,500,20,heterogeneous,2,Full search every slot,A2G (planner model),0.4701680268482235,0.5878
+suburban,500,20,heterogeneous,2,Full search every slot,A2G + shadowing,0.43949140081660953,0.7286
+suburban,500,20,heterogeneous,2,Full search every slot,ITU-R P.1411,0.44774013752444985,0.7224
+suburban,500,20,heterogeneous,2,VTOPA rule,A2G (planner model),0.42161470814053403,0.6884
+suburban,500,20,heterogeneous,2,VTOPA rule,A2G + shadowing,0.40114869867751185,0.7642
+suburban,500,20,heterogeneous,2,VTOPA rule,ITU-R P.1411,0.4279281918657822,0.6234
+suburban,500,20,heterogeneous,2,Traffic centroid,A2G (planner model),0.4251292884759981,0.688
+suburban,500,20,heterogeneous,2,Traffic centroid,A2G + shadowing,0.38680132390273236,0.821
+suburban,500,20,heterogeneous,2,Traffic centroid,ITU-R P.1411,0.42708157187662016,0.6658
+suburban,500,20,heterogeneous,2,Fixed rooftop AP,A2G (planner model),0.37804195257717854,0.7636
+suburban,500,20,heterogeneous,2,Fixed rooftop AP,A2G + shadowing,0.336892122524362,0.8184
+suburban,500,20,heterogeneous,2,Fixed rooftop AP,ITU-R P.1411,0.35726287925909694,0.8552
+suburban,500,20,heterogeneous,3,TAPRA,A2G (planner model),0.5870092107489997,0.5102
+suburban,500,20,heterogeneous,3,TAPRA,A2G + shadowing,0.5471556438980851,0.6692
+suburban,500,20,heterogeneous,3,TAPRA,ITU-R P.1411,0.5796084645501,0.5708
+suburban,500,20,heterogeneous,3,Full search every slot,A2G (planner model),0.5821546544618234,0.507
+suburban,500,20,heterogeneous,3,Full search every slot,A2G + shadowing,0.5396227061183928,0.6826
+suburban,500,20,heterogeneous,3,Full search every slot,ITU-R P.1411,0.5652788306482005,0.6392
+suburban,500,20,heterogeneous,3,VTOPA rule,A2G (planner model),0.5399717138753222,0.5486
+suburban,500,20,heterogeneous,3,VTOPA rule,A2G + shadowing,0.5161203851053222,0.6772
+suburban,500,20,heterogeneous,3,VTOPA rule,ITU-R P.1411,0.5453887759448942,0.5316
+suburban,500,20,heterogeneous,3,Traffic centroid,A2G (planner model),0.5526571758560245,0.5966
+suburban,500,20,heterogeneous,3,Traffic centroid,A2G + shadowing,0.5141097730601458,0.7188
+suburban,500,20,heterogeneous,3,Traffic centroid,ITU-R P.1411,0.5508389386067859,0.5666
+suburban,500,20,heterogeneous,3,Fixed rooftop AP,A2G (planner model),0.43872486638060615,0.5858
+suburban,500,20,heterogeneous,3,Fixed rooftop AP,A2G + shadowing,0.41826082755069627,0.6524
+suburban,500,20,heterogeneous,3,Fixed rooftop AP,ITU-R P.1411,0.4331539466211796,0.6292
+suburban,500,20,heterogeneous,4,TAPRA,A2G (planner model),0.48622566181193133,0.5974
+suburban,500,20,heterogeneous,4,TAPRA,A2G + shadowing,0.4356783529839127,0.7474
+suburban,500,20,heterogeneous,4,TAPRA,ITU-R P.1411,0.4681453306143262,0.7246
+suburban,500,20,heterogeneous,4,Full search every slot,A2G (planner model),0.4969221818779572,0.626
+suburban,500,20,heterogeneous,4,Full search every slot,A2G + shadowing,0.44445304027787347,0.7678
+suburban,500,20,heterogeneous,4,Full search every slot,ITU-R P.1411,0.4801034051326815,0.711
+suburban,500,20,heterogeneous,4,VTOPA rule,A2G (planner model),0.4612348064542739,0.6574
+suburban,500,20,heterogeneous,4,VTOPA rule,A2G + shadowing,0.42573854220851026,0.8076
+suburban,500,20,heterogeneous,4,VTOPA rule,ITU-R P.1411,0.46569846968670686,0.6308
+suburban,500,20,heterogeneous,4,Traffic centroid,A2G (planner model),0.4459127986112467,0.7108
+suburban,500,20,heterogeneous,4,Traffic centroid,A2G + shadowing,0.4080334043707459,0.7858
+suburban,500,20,heterogeneous,4,Traffic centroid,ITU-R P.1411,0.43721438264478113,0.7346
+suburban,500,20,heterogeneous,4,Fixed rooftop AP,A2G (planner model),0.334021608289243,0.6746
+suburban,500,20,heterogeneous,4,Fixed rooftop AP,A2G + shadowing,0.32136171633722566,0.7202
+suburban,500,20,heterogeneous,4,Fixed rooftop AP,ITU-R P.1411,0.3283601745591139,0.7208
+suburban,500,20,heterogeneous,5,TAPRA,A2G (planner model),0.5546420755178653,0.543
+suburban,500,20,heterogeneous,5,TAPRA,A2G + shadowing,0.5054112696567968,0.7598
+suburban,500,20,heterogeneous,5,TAPRA,ITU-R P.1411,0.5473241866399394,0.6042
+suburban,500,20,heterogeneous,5,Full search every slot,A2G (planner model),0.5565181599669842,0.5986
+suburban,500,20,heterogeneous,5,Full search every slot,A2G + shadowing,0.5075746180885553,0.7604
+suburban,500,20,heterogeneous,5,Full search every slot,ITU-R P.1411,0.5392423672084097,0.6956
+suburban,500,20,heterogeneous,5,VTOPA rule,A2G (planner model),0.506749795480047,0.6936
+suburban,500,20,heterogeneous,5,VTOPA rule,A2G + shadowing,0.4893676704481104,0.7694
+suburban,500,20,heterogeneous,5,VTOPA rule,ITU-R P.1411,0.5171081662869226,0.6122
+suburban,500,20,heterogeneous,5,Traffic centroid,A2G (planner model),0.5268930334375781,0.583
+suburban,500,20,heterogeneous,5,Traffic centroid,A2G + shadowing,0.49550963434666084,0.7304
+suburban,500,20,heterogeneous,5,Traffic centroid,ITU-R P.1411,0.5260965553674201,0.5962
+suburban,500,20,heterogeneous,5,Fixed rooftop AP,A2G (planner model),0.47961347084848294,0.5876
+suburban,500,20,heterogeneous,5,Fixed rooftop AP,A2G + shadowing,0.44432348318837284,0.7186
+suburban,500,20,heterogeneous,5,Fixed rooftop AP,ITU-R P.1411,0.46601787113983856,0.6732
+suburban,500,20,heterogeneous,6,TAPRA,A2G (planner model),0.4952058026177916,0.5744
+suburban,500,20,heterogeneous,6,TAPRA,A2G + shadowing,0.45337559257036114,0.7054
+suburban,500,20,heterogeneous,6,TAPRA,ITU-R P.1411,0.4680813528515107,0.7144
+suburban,500,20,heterogeneous,6,Full search every slot,A2G (planner model),0.5012707727469096,0.5346
+suburban,500,20,heterogeneous,6,Full search every slot,A2G + shadowing,0.45697690498854954,0.675
+suburban,500,20,heterogeneous,6,Full search every slot,ITU-R P.1411,0.47863873540619645,0.6774
+suburban,500,20,heterogeneous,6,VTOPA rule,A2G (planner model),0.45237150609177434,0.6848
+suburban,500,20,heterogeneous,6,VTOPA rule,A2G + shadowing,0.4230645951852225,0.7668
+suburban,500,20,heterogeneous,6,VTOPA rule,ITU-R P.1411,0.4588361561547087,0.631
+suburban,500,20,heterogeneous,6,Fixed rooftop AP,A2G (planner model),0.3939078831813115,0.7108
+suburban,500,20,heterogeneous,6,Fixed rooftop AP,A2G + shadowing,0.3605872879251477,0.7302
+suburban,500,20,heterogeneous,6,Fixed rooftop AP,ITU-R P.1411,0.36419012456788996,0.8226
+suburban,500,20,heterogeneous,6,Traffic centroid,A2G (planner model),0.45107166886851985,0.6612
+suburban,500,20,heterogeneous,6,Traffic centroid,A2G + shadowing,0.4053372381869185,0.8104
+suburban,500,20,heterogeneous,6,Traffic centroid,ITU-R P.1411,0.44997810558229273,0.6828
+suburban,500,20,heterogeneous,7,TAPRA,A2G (planner model),0.5760388503163978,0.5548
+suburban,500,20,heterogeneous,7,TAPRA,A2G + shadowing,0.5181823006102575,0.7456
+suburban,500,20,heterogeneous,7,TAPRA,ITU-R P.1411,0.56273600544214,0.6474
+suburban,500,20,heterogeneous,7,Full search every slot,A2G (planner model),0.5763364437277917,0.555
+suburban,500,20,heterogeneous,7,Full search every slot,A2G + shadowing,0.5133758745109518,0.7658
+suburban,500,20,heterogeneous,7,Full search every slot,ITU-R P.1411,0.5581755506562994,0.6666
+suburban,500,20,heterogeneous,7,VTOPA rule,A2G (planner model),0.5444101688725654,0.6334
+suburban,500,20,heterogeneous,7,VTOPA rule,A2G + shadowing,0.5005262324144338,0.775
+suburban,500,20,heterogeneous,7,VTOPA rule,ITU-R P.1411,0.5540174944621945,0.56
+suburban,500,20,heterogeneous,7,Traffic centroid,A2G (planner model),0.5475902264902438,0.5708
+suburban,500,20,heterogeneous,7,Traffic centroid,A2G + shadowing,0.499029032176814,0.7262
+suburban,500,20,heterogeneous,7,Traffic centroid,ITU-R P.1411,0.5476408298106387,0.5836
+suburban,500,20,heterogeneous,7,Fixed rooftop AP,A2G (planner model),0.469296857007778,0.5888
+suburban,500,20,heterogeneous,7,Fixed rooftop AP,A2G + shadowing,0.44031162096234105,0.685
+suburban,500,20,heterogeneous,7,Fixed rooftop AP,ITU-R P.1411,0.463703309759271,0.6398
+suburban,500,20,heterogeneous,8,TAPRA,A2G (planner model),0.501116877017745,0.5678
+suburban,500,20,heterogeneous,8,TAPRA,A2G + shadowing,0.4467381241099143,0.7616
+suburban,500,20,heterogeneous,8,TAPRA,ITU-R P.1411,0.4971819108151078,0.6004
+suburban,500,20,heterogeneous,8,Full search every slot,A2G (planner model),0.5017346763057565,0.531
+suburban,500,20,heterogeneous,8,Full search every slot,A2G + shadowing,0.4567217203764237,0.7108
+suburban,500,20,heterogeneous,8,Full search every slot,ITU-R P.1411,0.49228591921996134,0.5918
+suburban,500,20,heterogeneous,8,VTOPA rule,A2G (planner model),0.4388651764269101,0.7194
+suburban,500,20,heterogeneous,8,VTOPA rule,A2G + shadowing,0.4094344169756587,0.812
+suburban,500,20,heterogeneous,8,VTOPA rule,ITU-R P.1411,0.4449045790103055,0.6728
+suburban,500,20,heterogeneous,8,Traffic centroid,A2G (planner model),0.45872290418383227,0.7458
+suburban,500,20,heterogeneous,8,Traffic centroid,A2G + shadowing,0.40788277922168037,0.8568
+suburban,500,20,heterogeneous,8,Traffic centroid,ITU-R P.1411,0.4626694096193527,0.6764
+suburban,500,20,heterogeneous,8,Fixed rooftop AP,A2G (planner model),0.4162791255915845,0.6932
+suburban,500,20,heterogeneous,8,Fixed rooftop AP,A2G + shadowing,0.3635272978455763,0.7876
+suburban,500,20,heterogeneous,8,Fixed rooftop AP,ITU-R P.1411,0.38880667684792874,0.7972
+suburban,500,20,heterogeneous,9,TAPRA,A2G (planner model),0.5667459796569452,0.536
+suburban,500,20,heterogeneous,9,TAPRA,A2G + shadowing,0.5120954789758023,0.7098
+suburban,500,20,heterogeneous,9,TAPRA,ITU-R P.1411,0.5520470829459616,0.6478
+suburban,500,20,heterogeneous,9,Full search every slot,A2G (planner model),0.5751782510803373,0.5386
+suburban,500,20,heterogeneous,9,Full search every slot,A2G + shadowing,0.5123077432557355,0.7114
+suburban,500,20,heterogeneous,9,Full search every slot,ITU-R P.1411,0.5410437284059023,0.7436
+suburban,500,20,heterogeneous,9,VTOPA rule,A2G (planner model),0.5210756236482255,0.6568
+suburban,500,20,heterogeneous,9,VTOPA rule,A2G + shadowing,0.4854942046830448,0.7606
+suburban,500,20,heterogeneous,9,VTOPA rule,ITU-R P.1411,0.5293025321570167,0.5868
+suburban,500,20,heterogeneous,9,Traffic centroid,A2G (planner model),0.5327331640844113,0.5972
+suburban,500,20,heterogeneous,9,Traffic centroid,A2G + shadowing,0.4897869832704567,0.7314
+suburban,500,20,heterogeneous,9,Traffic centroid,ITU-R P.1411,0.5334865095205534,0.6072
+suburban,500,20,heterogeneous,9,Fixed rooftop AP,A2G (planner model),0.4216604305446727,0.6264
+suburban,500,20,heterogeneous,9,Fixed rooftop AP,A2G + shadowing,0.4003831716792825,0.689
+suburban,500,20,heterogeneous,9,Fixed rooftop AP,ITU-R P.1411,0.40785144337466467,0.6934
+suburban,500,20,heterogeneous,10,TAPRA,A2G (planner model),0.5939390013148428,0.5104
+suburban,500,20,heterogeneous,10,TAPRA,A2G + shadowing,0.548782261923793,0.6648
+suburban,500,20,heterogeneous,10,TAPRA,ITU-R P.1411,0.578412862284675,0.6382
+suburban,500,20,heterogeneous,10,Full search every slot,A2G (planner model),0.594237842995378,0.5092
+suburban,500,20,heterogeneous,10,Full search every slot,A2G + shadowing,0.5412634664584723,0.6718
+suburban,500,20,heterogeneous,10,Full search every slot,ITU-R P.1411,0.569456424348323,0.6558
+suburban,500,20,heterogeneous,10,VTOPA rule,A2G (planner model),0.5411440680622693,0.6288
+suburban,500,20,heterogeneous,10,VTOPA rule,A2G + shadowing,0.5076502269025276,0.7174
+suburban,500,20,heterogeneous,10,VTOPA rule,ITU-R P.1411,0.5472841125275647,0.5776
+suburban,500,20,heterogeneous,10,Traffic centroid,A2G (planner model),0.5397136087868791,0.6342
+suburban,500,20,heterogeneous,10,Traffic centroid,A2G + shadowing,0.4920556035669149,0.7432
+suburban,500,20,heterogeneous,10,Traffic centroid,ITU-R P.1411,0.5332048267798811,0.6986
+suburban,500,20,heterogeneous,10,Fixed rooftop AP,A2G (planner model),0.4616521866037374,0.5648
+suburban,500,20,heterogeneous,10,Fixed rooftop AP,A2G + shadowing,0.428991097635413,0.6836
+suburban,500,20,heterogeneous,10,Fixed rooftop AP,ITU-R P.1411,0.45136164501485976,0.6386
